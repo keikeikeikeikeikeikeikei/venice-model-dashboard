@@ -18945,7 +18945,8 @@
           "high_resolution",
           "long_duration",
           "cinematic",
-          "photorealistic"
+          "photorealistic",
+          "fast"
         ],
         "description": "Flux 3 Max's image-to-video variant animates a still image, with an optional end frame, into a 5- to 20-second clip at up to 1080p with synchronized audio.",
         "name": "Flux 3 Max",
@@ -20145,9 +20146,6 @@
             "h264_output": true
           }
         },
-        "model_sets": [
-          "fast"
-        ],
         "description": "Topaz Video Deblur restores clarity to fast-moving, motion-blurred footage at the source resolution. The output keeps the source video's length.",
         "name": "Topaz Video Deblur",
         "offline": false,
