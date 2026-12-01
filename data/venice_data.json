@@ -6399,38 +6399,38 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 4,
-            "diem": 4
-          },
-          "cache_input": {
-            "usd": 0.4,
-            "diem": 0.4
-          },
-          "cache_write": {
             "usd": 5,
             "diem": 5
           },
+          "cache_input": {
+            "usd": 0.5,
+            "diem": 0.5
+          },
+          "cache_write": {
+            "usd": 6.25,
+            "diem": 6.25
+          },
           "output": {
-            "usd": 20,
-            "diem": 20
+            "usd": 30,
+            "diem": 30
           },
           "extended": {
             "context_token_threshold": 272000,
             "input": {
-              "usd": 8,
-              "diem": 8
-            },
-            "output": {
-              "usd": 30,
-              "diem": 30
-            },
-            "cache_input": {
-              "usd": 0.8,
-              "diem": 0.8
-            },
-            "cache_write": {
               "usd": 10,
               "diem": 10
+            },
+            "output": {
+              "usd": 45,
+              "diem": 45
+            },
+            "cache_input": {
+              "usd": 1,
+              "diem": 1
+            },
+            "cache_write": {
+              "usd": 12.5,
+              "diem": 12.5
             }
           }
         },
@@ -6481,38 +6481,38 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 4,
-            "diem": 4
-          },
-          "cache_input": {
-            "usd": 0.4,
-            "diem": 0.4
-          },
-          "cache_write": {
             "usd": 5,
             "diem": 5
           },
+          "cache_input": {
+            "usd": 0.5,
+            "diem": 0.5
+          },
+          "cache_write": {
+            "usd": 6.25,
+            "diem": 6.25
+          },
           "output": {
-            "usd": 20,
-            "diem": 20
+            "usd": 30,
+            "diem": 30
           },
           "extended": {
             "context_token_threshold": 272000,
             "input": {
-              "usd": 8,
-              "diem": 8
-            },
-            "output": {
-              "usd": 30,
-              "diem": 30
-            },
-            "cache_input": {
-              "usd": 0.8,
-              "diem": 0.8
-            },
-            "cache_write": {
               "usd": 10,
               "diem": 10
+            },
+            "output": {
+              "usd": 45,
+              "diem": 45
+            },
+            "cache_input": {
+              "usd": 1,
+              "diem": 1
+            },
+            "cache_write": {
+              "usd": 12.5,
+              "diem": 12.5
             }
           }
         },
@@ -16099,7 +16099,8 @@
           "long_duration",
           "cinematic",
           "photorealistic",
-          "venice_recommendations"
+          "venice_recommendations",
+          "fast"
         ],
         "description": "MiniMax H3 Max R2V generates 5- to 15-second clips at up to 1080p from reference images, videos and audio, cited in the prompt as @Image1, @Video1 and so on, with native audio.",
         "name": "MiniMax H3 Max R2V",
@@ -18989,8 +18990,7 @@
           "high_resolution",
           "audio",
           "cinematic",
-          "long_duration",
-          "fast"
+          "long_duration"
         ],
         "description": "PixVerse C1 is PixVerse's film-grade video model, generating 3- to 15-second clips at up to 1080p from text, with optional native audio.",
         "name": "PixVerse C1",
