@@ -7,16 +7,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 2.5,
-            "diem": 2.5
+            "usd": 5,
+            "diem": 5
           },
           "cache_input": {
-            "usd": 0.125,
-            "diem": 0.125
+            "usd": 0.25,
+            "diem": 0.25
           },
           "output": {
-            "usd": 12.5,
-            "diem": 12.5
+            "usd": 25,
+            "diem": 25
           }
         },
         "availableContextTokens": 1000000,
@@ -61,16 +61,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 2.5,
-            "diem": 2.5
+            "usd": 5,
+            "diem": 5
           },
           "cache_input": {
-            "usd": 0.125,
-            "diem": 0.125
+            "usd": 0.25,
+            "diem": 0.25
           },
           "output": {
-            "usd": 12.5,
-            "diem": 12.5
+            "usd": 25,
+            "diem": 25
           }
         },
         "availableContextTokens": 1000000,
@@ -640,74 +640,14 @@
           "supportsXSearch": false
         },
         "deprecation": {
-          "autoRemap": false,
+          "autoRemap": true,
           "date": "2026-12-01T16:38:00.000Z",
-          "removesAt": "2026-12-01T16:38:00.000Z"
+          "removesAt": "2026-12-01T16:38:00.000Z",
+          "replacementModelId": "z-ai-glm-5-3"
         },
         "description": "GLM-5.1, the successor to GLM-5, is a large language model developed by Z.ai, featuring significantly enhanced reasoning capabilities, improved instruction following, and support for multiple languages. Supports large context windows for processing extensive text and detailed analysis with fast inference speed.",
         "name": "GLM 5.1",
         "modelSource": "https://huggingface.co/zai-org/GLM-5.1",
-        "offline": false,
-        "privacy": "private",
-        "traits": []
-      },
-      "object": "model",
-      "owned_by": "venice.ai",
-      "type": "text"
-    },
-    {
-      "context_length": 198000,
-      "created": 1770768000,
-      "id": "zai-org-glm-5",
-      "model_spec": {
-        "pricing": {
-          "input": {
-            "usd": 1,
-            "diem": 1
-          },
-          "cache_input": {
-            "usd": 0.2,
-            "diem": 0.2
-          },
-          "output": {
-            "usd": 3.2,
-            "diem": 3.2
-          }
-        },
-        "availableContextTokens": 198000,
-        "maxCompletionTokens": 32000,
-        "capabilities": {
-          "optimizedForCode": true,
-          "quantization": "fp8",
-          "supportsAudioInput": false,
-          "supportsFunctionCalling": true,
-          "supportsLogProbs": false,
-          "supportsMultipleImages": false,
-          "supportsReasoning": true,
-          "supportsReasoningEffort": true,
-          "reasoningEffortOptions": [
-            "none",
-            "low",
-            "medium",
-            "high"
-          ],
-          "defaultReasoningEffort": "low",
-          "supportsResponseSchema": true,
-          "supportsTeeAttestation": false,
-          "supportsE2EE": false,
-          "supportsVideoInput": false,
-          "supportsVision": false,
-          "supportsWebSearch": true,
-          "supportsXSearch": false
-        },
-        "deprecation": {
-          "autoRemap": false,
-          "date": "2026-12-01T00:00:00.000Z",
-          "removesAt": "2026-12-01T00:00:00.000Z"
-        },
-        "description": "GLM-5, the successor to GLM-4.7, is a large language model developed by Z.ai, featuring significantly enhanced reasoning capabilities, improved instruction following, and support for multiple languages. Supports large context windows for processing extensive text and detailed analysis.",
-        "name": "GLM 5",
-        "modelSource": "https://huggingface.co/zai-org/GLM-5",
         "offline": false,
         "privacy": "private",
         "traits": []
@@ -1864,9 +1804,10 @@
           "supportsXSearch": false
         },
         "deprecation": {
-          "autoRemap": false,
+          "autoRemap": true,
           "date": "2026-12-03T00:00:00.000Z",
-          "removesAt": "2026-12-03T00:00:00.000Z"
+          "removesAt": "2026-12-03T00:00:00.000Z",
+          "replacementModelId": "qwen3-235b-a22b-instruct-2507"
         },
         "description": "Reasons step by step before it answers. Built for in-depth research and handling long, complex documents. Ideal for technical work and high-precision tasks.",
         "name": "Qwen 3 235B A22B Thinking 2507",
@@ -2180,58 +2121,6 @@
         "offline": false,
         "privacy": "private",
         "traits": []
-      },
-      "object": "model",
-      "owned_by": "venice.ai",
-      "type": "text"
-    },
-    {
-      "context_length": 256000,
-      "created": 1776038400,
-      "id": "gemma-4-uncensored",
-      "model_spec": {
-        "pricing": {
-          "input": {
-            "usd": 0.1625,
-            "diem": 0.1625
-          },
-          "output": {
-            "usd": 0.5,
-            "diem": 0.5
-          }
-        },
-        "availableContextTokens": 256000,
-        "maxCompletionTokens": 8192,
-        "capabilities": {
-          "optimizedForCode": false,
-          "quantization": "int4",
-          "supportsAudioInput": false,
-          "supportsFunctionCalling": true,
-          "supportsLogProbs": true,
-          "supportsMultipleImages": false,
-          "supportsReasoning": false,
-          "supportsReasoningEffort": false,
-          "supportsResponseSchema": true,
-          "supportsTeeAttestation": false,
-          "supportsE2EE": false,
-          "supportsVideoInput": false,
-          "supportsVision": true,
-          "supportsWebSearch": true,
-          "supportsXSearch": false
-        },
-        "deprecation": {
-          "autoRemap": true,
-          "date": "2026-12-01T00:00:00.000Z",
-          "removesAt": "2026-12-01T00:00:00.000Z",
-          "replacementModelId": "glm-5-3-flash-uncensored"
-        },
-        "description": "Gemma 4 Uncensored is an uncensored variant of Google Gemma 4 26B, a Mixture-of-Experts model with 26B total parameters and only 4B active per token. Fine-tuned for uncensored chat without content filtering, it supports 256K context, coding, and general-purpose conversation.",
-        "name": "Gemma 4 Uncensored",
-        "modelSource": "https://huggingface.co/Jiunsong/supergemma4-26b-uncensored-gguf-v2",
-        "offline": false,
-        "privacy": "private",
-        "traits": [],
-        "uncensored": true
       },
       "object": "model",
       "owned_by": "venice.ai",
@@ -3653,6 +3542,12 @@
           "supportsWebSearch": true,
           "supportsXSearch": false
         },
+        "deprecation": {
+          "autoRemap": true,
+          "date": "2027-01-22T00:00:00.000Z",
+          "removesAt": "2027-01-22T00:00:00.000Z",
+          "replacementModelId": "claude-opus-5-5"
+        },
         "description": "Claude Opus 4.5 is Anthropic's frontier reasoning model optimized for complex software engineering, agentic workflows, and long-horizon computer use. It offers strong multimodal capabilities, competitive performance across real-world coding and reasoning benchmarks, and improved robustness to prompt injection.",
         "name": "Claude Opus 4.5",
         "modelSource": "",
@@ -4235,67 +4130,6 @@
     },
     {
       "context_length": 256000,
-      "created": 1781308800,
-      "id": "kimi-k2-7-code",
-      "model_spec": {
-        "pricing": {
-          "input": {
-            "usd": 0.75,
-            "diem": 0.75
-          },
-          "cache_input": {
-            "usd": 0.16,
-            "diem": 0.16
-          },
-          "output": {
-            "usd": 3.5,
-            "diem": 3.5
-          }
-        },
-        "availableContextTokens": 256000,
-        "maxCompletionTokens": 65536,
-        "capabilities": {
-          "optimizedForCode": true,
-          "quantization": "int4",
-          "supportsAudioInput": false,
-          "supportsFunctionCalling": true,
-          "supportsLogProbs": false,
-          "supportsMultipleImages": true,
-          "maxImages": 10,
-          "supportsReasoning": true,
-          "supportsReasoningEffort": true,
-          "reasoningEffortOptions": [
-            "low",
-            "medium",
-            "high"
-          ],
-          "defaultReasoningEffort": "high",
-          "supportsResponseSchema": true,
-          "supportsTeeAttestation": false,
-          "supportsE2EE": false,
-          "supportsVideoInput": false,
-          "supportsVision": true,
-          "supportsWebSearch": true,
-          "supportsXSearch": false
-        },
-        "deprecation": {
-          "autoRemap": false,
-          "date": "2026-12-01T00:00:00.000Z",
-          "removesAt": "2026-12-01T00:00:00.000Z"
-        },
-        "description": "Kimi K2.7 Code is Moonshot AI's coding-focused agentic model built on Kimi K2.6, with 1T total parameters and 32B active parameters. It always operates in thinking mode, supports text and image input, and targets long-horizon software engineering, agentic task decomposition, and multi-turn coding workflows with 256K context.",
-        "name": "Kimi K2.7 Code",
-        "modelSource": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
-        "offline": false,
-        "privacy": "private",
-        "traits": []
-      },
-      "object": "model",
-      "owned_by": "venice.ai",
-      "type": "text"
-    },
-    {
-      "context_length": 256000,
       "created": 1776643200,
       "id": "kimi-k2-6",
       "model_spec": {
@@ -4458,9 +4292,10 @@
           "supportsXSearch": false
         },
         "deprecation": {
-          "autoRemap": false,
+          "autoRemap": true,
           "date": "2026-12-03T00:00:00.000Z",
-          "removesAt": "2026-12-03T00:00:00.000Z"
+          "removesAt": "2026-12-03T00:00:00.000Z",
+          "replacementModelId": "xiaomi-mimo-v2-6-flash"
         },
         "description": "MiMo-V2.5 is Xiaomi's native omnimodal model with strong agentic capabilities, supporting text, image, video, and audio understanding in a unified architecture. Built on a sparse Mixture-of-Experts backbone with 310B total and 15B active parameters, it delivers long-context reasoning up to 1M tokens, function calling, and multimodal perception.",
         "name": "MiMo-V2.5",
@@ -5882,6 +5717,12 @@
           "supportsVision": true,
           "supportsWebSearch": true,
           "supportsXSearch": false
+        },
+        "deprecation": {
+          "autoRemap": true,
+          "date": "2027-04-01T00:00:00.000Z",
+          "removesAt": "2027-04-01T00:00:00.000Z",
+          "replacementModelId": "openai-gpt-6-sol"
         },
         "description": "GPT-5.3 Codex, the successor to GPT-5.2 Codex, is OpenAI's specialized coding model, optimized for advanced software development, code generation, and technical problem-solving. It supports a longer context window and longer outputs than GPT-5.2 Codex.",
         "name": "GPT-5.3 Codex",
@@ -7648,6 +7489,12 @@
           "supportsWebSearch": true,
           "supportsXSearch": false
         },
+        "deprecation": {
+          "autoRemap": true,
+          "date": "2027-01-14T00:00:00.000Z",
+          "removesAt": "2027-01-14T00:00:00.000Z",
+          "replacementModelId": "openai-gpt-6-luna"
+        },
         "description": "OpenAI's multimodal model with vision capabilities, strong reasoning, and broad knowledge. Popular for its balanced performance across tasks. Version: 2024-11-20.",
         "name": "GPT-4o",
         "modelSource": "https://developers.openai.com/api/docs/models/gpt-4o",
@@ -7697,6 +7544,12 @@
           "supportsVision": true,
           "supportsWebSearch": true,
           "supportsXSearch": false
+        },
+        "deprecation": {
+          "autoRemap": true,
+          "date": "2027-01-14T00:00:00.000Z",
+          "removesAt": "2027-01-14T00:00:00.000Z",
+          "replacementModelId": "openai-gpt-6-luna"
         },
         "description": "OpenAI's cost-efficient small model that delivers GPT-4 level intelligence at a fraction of the cost. Ideal for high-volume applications requiring strong reasoning. Version: 2024-07-18.",
         "name": "GPT-4o Mini",
@@ -7854,9 +7707,10 @@
           "supportsXSearch": false
         },
         "deprecation": {
-          "autoRemap": false,
+          "autoRemap": true,
           "date": "2026-12-03T00:00:00.000Z",
-          "removesAt": "2026-12-03T00:00:00.000Z"
+          "removesAt": "2026-12-03T00:00:00.000Z",
+          "replacementModelId": "minimax-m3-preview"
         },
         "description": "MiniMax-M2.5 is a large language model optimized for coding, agentic workflows, and modern application development with enhanced reasoning capabilities.",
         "name": "MiniMax M2.5",
@@ -7915,9 +7769,10 @@
           "supportsXSearch": false
         },
         "deprecation": {
-          "autoRemap": false,
+          "autoRemap": true,
           "date": "2026-12-03T00:00:00.000Z",
-          "removesAt": "2026-12-03T00:00:00.000Z"
+          "removesAt": "2026-12-03T00:00:00.000Z",
+          "replacementModelId": "minimax-m3-preview"
         },
         "description": "MiniMax-M2.7 is a large language model designed for autonomous, real-world productivity with advanced agentic capabilities through multi-agent collaboration.",
         "name": "MiniMax M2.7",
@@ -7965,7 +7820,7 @@
           "supportsXSearch": false
         },
         "deprecation": {
-          "autoRemap": false,
+          "autoRemap": true,
           "date": "2026-12-03T00:00:00.000Z",
           "removesAt": "2026-12-03T00:00:00.000Z",
           "replacementModelId": "nvidia-nemotron-3-5-lightning-30b-a3b"
@@ -8733,7 +8588,7 @@
           "supportsXSearch": false
         },
         "deprecation": {
-          "autoRemap": false,
+          "autoRemap": true,
           "date": "2026-12-02T00:00:00.000Z",
           "removesAt": "2026-12-02T00:00:00.000Z",
           "replacementModelId": "hy4"
@@ -24468,6 +24323,13 @@
           "inpaint": {
             "usd": 0.06,
             "diem": 0.06
+          },
+          "inputImages": {
+            "included": 1,
+            "additional": {
+              "usd": 0.0034500000000000004,
+              "diem": 0.0034500000000000004
+            }
           }
         },
         "constraints": {
@@ -24484,7 +24346,8 @@
             "4:5"
           ],
           "promptCharacterLimit": 6000,
-          "combineImages": false,
+          "combineImages": true,
+          "maxInputImages": 9,
           "singleImageAspectRatio": false
         },
         "supportsOptimizePromptThinking": false,
@@ -24506,6 +24369,13 @@
           "inpaint": {
             "usd": 0.13,
             "diem": 0.13
+          },
+          "inputImages": {
+            "included": 1,
+            "additional": {
+              "usd": 0.0034500000000000004,
+              "diem": 0.0034500000000000004
+            }
           }
         },
         "constraints": {
@@ -24522,7 +24392,8 @@
             "4:5"
           ],
           "promptCharacterLimit": 6000,
-          "combineImages": false,
+          "combineImages": true,
+          "maxInputImages": 9,
           "singleImageAspectRatio": false
         },
         "supportsOptimizePromptThinking": false,
