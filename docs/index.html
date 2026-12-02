@@ -812,7 +812,7 @@
     <div class="container">
         <header>
             <h1>Venice Model Pricing</h1>
-            <div class="meta">Generated from Live API Data (2026-12-02 06:01)</div>
+            <div class="meta">Generated from Live API Data (2026-12-02 13:28)</div>
         </header>
 
         <div class="controls">
@@ -5345,6 +5345,12 @@
           "supportsWebSearch": true,
           "supportsXSearch": false
         },
+        "deprecation": {
+          "autoRemap": true,
+          "date": "2026-12-23T00:00:00.000Z",
+          "removesAt": "2026-12-23T00:00:00.000Z",
+          "replacementModelId": "deepseek-v4-1-flash-1017"
+        },
         "description": "DeepSeek V4 Flash 0731 follows the 0423 release of DeepSeek V4 Flash, an efficiency-optimized 284B-parameter Mixture-of-Experts model with 13B active parameters and a 1M-token context window. Tuned for fast inference and high-throughput workloads while maintaining strong reasoning and coding performance.",
         "name": "DeepSeek V4 Flash 0731",
         "modelSource": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -5401,6 +5407,12 @@
           "supportsVision": true,
           "supportsWebSearch": true,
           "supportsXSearch": false
+        },
+        "deprecation": {
+          "autoRemap": true,
+          "date": "2026-12-23T00:00:00.000Z",
+          "removesAt": "2026-12-23T00:00:00.000Z",
+          "replacementModelId": "deepseek-v4-1-flash-1017"
         },
         "description": "DeepSeek V4.1 Flash is a multimodal Mixture-of-Experts model with 552B backbone parameters (8B active on input, 16B on output) and a 1M-token context window. It natively processes images and text, with strong reasoning, coding, and agentic performance.",
         "name": "DeepSeek V4.1 Flash",
@@ -8609,6 +8621,63 @@
       "type": "text"
     },
     {
+      "context_length": 1048568,
+      "created": 1796169600,
+      "id": "amazon-ergo-1-0",
+      "model_spec": {
+        "pricing": {
+          "input": {
+            "usd": 1,
+            "diem": 1
+          },
+          "cache_input": {
+            "usd": 0.03,
+            "diem": 0.03
+          },
+          "output": {
+            "usd": 3,
+            "diem": 3
+          }
+        },
+        "availableContextTokens": 1048568,
+        "maxCompletionTokens": 131072,
+        "capabilities": {
+          "optimizedForCode": true,
+          "quantization": "fp4",
+          "supportsAudioInput": false,
+          "supportsFunctionCalling": true,
+          "supportsLogProbs": false,
+          "supportsMultipleImages": false,
+          "supportsReasoning": true,
+          "supportsReasoningEffort": true,
+          "reasoningEffortOptions": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultReasoningEffort": "medium",
+          "supportsResponseSchema": true,
+          "supportsTeeAttestation": false,
+          "supportsE2EE": false,
+          "supportsVideoInput": false,
+          "supportsVision": false,
+          "supportsWebSearch": true,
+          "supportsXSearch": false
+        },
+        "description": "Amazon Ergo 1.0 is an open-weight agentic reasoning model from Amazon built for software engineering and enterprise workflows. It uses a 1.1T-parameter mixture-of-experts architecture (55B active) with a 1M-token context window.",
+        "name": "Amazon Ergo 1.0",
+        "modelSource": "https://huggingface.co/Amazon-FMR/Ergo",
+        "offline": false,
+        "privacy": "anonymized",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "text"
+    },
+    {
       "context_length": 128000,
       "created": 1769472000,
       "id": "nvidia-nemotron-3-nano-30b-a3b",
@@ -8806,6 +8875,12 @@
           "supportsVision": false,
           "supportsWebSearch": true,
           "supportsXSearch": false
+        },
+        "deprecation": {
+          "autoRemap": true,
+          "date": "2026-12-23T00:00:00.000Z",
+          "removesAt": "2026-12-23T00:00:00.000Z",
+          "replacementModelId": "nvidia-nemotron-3-5-super-vl-120b-a12b"
         },
         "description": "NVIDIA Nemotron 3 Ultra is built for frontier reasoning, orchestration, coding agents, deep research, and complex enterprise workflows. It delivers up to 5x faster inference and up to 30% lower cost for agentic workloads.",
         "name": "NVIDIA Nemotron 3 Ultra",
@@ -9358,67 +9433,6 @@
         "description": "Hy4 is a 770B-parameter Mixture-of-Experts flagship model from the Tencent Hy team, with 49B parameters active per token and a 1M-token context window. It is post-trained for software engineering, office and data analysis, game development, and scientific research, with strong long-horizon reasoning, tool use, and agentic performance.",
         "name": "Hy4",
         "modelSource": "https://huggingface.co/tencent/Hy4",
-        "offline": false,
-        "privacy": "private",
-        "traits": []
-      },
-      "object": "model",
-      "owned_by": "venice.ai",
-      "type": "text"
-    },
-    {
-      "context_length": 1048576,
-      "created": 1787875200,
-      "id": "hy4-preview",
-      "model_spec": {
-        "pricing": {
-          "input": {
-            "usd": 1.0425,
-            "diem": 1.0425
-          },
-          "cache_input": {
-            "usd": 0.0525,
-            "diem": 0.0525
-          },
-          "output": {
-            "usd": 3.12625,
-            "diem": 3.12625
-          }
-        },
-        "availableContextTokens": 1048576,
-        "maxCompletionTokens": 64000,
-        "capabilities": {
-          "optimizedForCode": true,
-          "quantization": "fp4",
-          "supportsAudioInput": false,
-          "supportsFunctionCalling": true,
-          "supportsLogProbs": false,
-          "supportsMultipleImages": false,
-          "supportsReasoning": true,
-          "supportsReasoningEffort": true,
-          "reasoningEffortOptions": [
-            "none",
-            "low",
-            "high"
-          ],
-          "defaultReasoningEffort": "high",
-          "supportsResponseSchema": true,
-          "supportsTeeAttestation": false,
-          "supportsE2EE": false,
-          "supportsVideoInput": false,
-          "supportsVision": false,
-          "supportsWebSearch": true,
-          "supportsXSearch": false
-        },
-        "deprecation": {
-          "autoRemap": true,
-          "date": "2026-12-02T00:00:00.000Z",
-          "removesAt": "2026-12-02T00:00:00.000Z",
-          "replacementModelId": "hy4"
-        },
-        "description": "Hy4 Preview is a 770B-parameter Mixture-of-Experts flagship model from the Tencent Hy team, with 49B parameters active per token and a 1M-token context window. It is post-trained for software engineering, office and data analysis, game development, and scientific research, with strong long-horizon reasoning, tool use, and agentic performance.",
-        "name": "Hy4 Preview",
-        "modelSource": "https://huggingface.co/tencent/Hy4-preview",
         "offline": false,
         "privacy": "private",
         "traits": []
@@ -13049,7 +13063,8 @@
           "cinematic",
           "photorealistic",
           "high_resolution",
-          "ultra_high_resolution"
+          "ultra_high_resolution",
+          "fast"
         ],
         "description": "Gemini Omni Flash 1.1's image-to-video variant animates a starting image into a 4- to 10-second clip at up to 4K, using Google's Gemini Omni Flash 1.1 video model.",
         "name": "Gemini Omni Flash 1.1",
@@ -16922,8 +16937,7 @@
           "long_duration",
           "cinematic",
           "photorealistic",
-          "venice_recommendations",
-          "fast"
+          "venice_recommendations"
         ],
         "description": "MiniMax H3 Max R2V generates 5- to 15-second clips at up to 1080p from reference images, videos and audio, cited in the prompt as @Image1, @Video1 and so on, with native audio.",
         "name": "MiniMax H3 Max R2V",
