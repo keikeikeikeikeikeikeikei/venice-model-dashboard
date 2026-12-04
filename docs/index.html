@@ -812,7 +812,7 @@
     <div class="container">
         <header>
             <h1>Venice Model Pricing</h1>
-            <div class="meta">Generated from Live API Data (2026-12-03 21:31)</div>
+            <div class="meta">Generated from Live API Data (2026-12-04 09:57)</div>
         </header>
 
         <div class="controls">
@@ -8371,6 +8371,64 @@
         "modelSource": "https://www.minimax.io/models/text/m3",
         "offline": false,
         "privacy": "private",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "text"
+    },
+    {
+      "context_length": 1000000,
+      "created": 1796256000,
+      "id": "minimax-m4",
+      "model_spec": {
+        "pricing": {
+          "input": {
+            "usd": 1,
+            "diem": 1
+          },
+          "cache_input": {
+            "usd": 0.0625,
+            "diem": 0.0625
+          },
+          "output": {
+            "usd": 3.875,
+            "diem": 3.875
+          }
+        },
+        "availableContextTokens": 1000000,
+        "maxCompletionTokens": 131072,
+        "capabilities": {
+          "optimizedForCode": true,
+          "quantization": "not-available",
+          "supportsAudioInput": false,
+          "supportsFunctionCalling": true,
+          "supportsLogProbs": false,
+          "supportsMultipleImages": true,
+          "maxImages": 10,
+          "supportsReasoning": true,
+          "supportsReasoningEffort": true,
+          "reasoningEffortOptions": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultReasoningEffort": "high",
+          "supportsResponseSchema": false,
+          "supportsTeeAttestation": false,
+          "supportsE2EE": false,
+          "supportsVideoInput": true,
+          "supportsVision": true,
+          "supportsWebSearch": true,
+          "supportsXSearch": false
+        },
+        "description": "MiniMax M4 is a 2.74T-parameter (66B active) natively multimodal flagship model from MiniMax for long-horizon coding, agentic workflows, and complex reasoning, with a 1M-token context window, text, image, and video input, and tunable thinking depth from low to max (high by default).",
+        "name": "MiniMax M4",
+        "modelSource": "https://platform.minimax.io/docs/guides/text-generation",
+        "offline": false,
+        "privacy": "anonymized",
         "traits": []
       },
       "object": "model",
