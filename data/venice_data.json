@@ -7538,7 +7538,7 @@
         },
         "description": "MiniMax M3.1 Flash is a frontier model for coding, agentic workflows, and complex reasoning, with a 1M-token context window, text, image, and video input, and tunable thinking depth from low to max (max by default).",
         "name": "MiniMax M3.1 Flash",
-        "modelSource": "https://www.minimax.io/models/text/m3",
+        "modelSource": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
         "offline": false,
         "privacy": "private",
         "traits": []
