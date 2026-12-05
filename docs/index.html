@@ -812,7 +812,7 @@
     <div class="container">
         <header>
             <h1>Venice Model Pricing</h1>
-            <div class="meta">Generated from Live API Data (2026-12-06 01:16)</div>
+            <div class="meta">Generated from Live API Data (2026-12-06 07:17)</div>
         </header>
 
         <div class="controls">
@@ -9799,10 +9799,6 @@
             }
           }
         },
-        "model_sets": [
-          "venice_recommendations",
-          "featured"
-        ],
         "constraints": {
           "promptCharacterLimit": 32000,
           "defaultResolution": "1K",
@@ -9833,6 +9829,158 @@
         "supportsStyleReferences": false,
         "description": "Flux 3 is Black Forest Labs' flagship image model, with native 2K and 4K output, precise layout control and strong text rendering. It accepts prompts of up to 32,000 characters and pairs with Flux 3 Edit for local edits and multi-reference composition.",
         "name": "Flux 3",
+        "offline": false,
+        "privacy": "anonymized",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "image"
+    },
+    {
+      "created": 1796342400,
+      "id": "flux-3-1-image",
+      "model_spec": {
+        "pricing": {
+          "resolutions": {
+            "1K": {
+              "usd": 0.04,
+              "diem": 0.04
+            },
+            "2K": {
+              "usd": 0.07,
+              "diem": 0.07
+            },
+            "4K": {
+              "usd": 0.33,
+              "diem": 0.33
+            }
+          },
+          "upscale": {
+            "2x": {
+              "usd": 0.02,
+              "diem": 0.02
+            },
+            "4x": {
+              "usd": 0.08,
+              "diem": 0.08
+            }
+          }
+        },
+        "model_sets": [
+          "venice_recommendations",
+          "featured"
+        ],
+        "constraints": {
+          "promptCharacterLimit": 32000,
+          "defaultResolution": "1K",
+          "resolutions": [
+            "1K",
+            "2K",
+            "4K"
+          ],
+          "aspectRatios": [
+            "1:1",
+            "21:9",
+            "2:1",
+            "16:9",
+            "3:2",
+            "7:5",
+            "4:3",
+            "5:4",
+            "4:5",
+            "3:4",
+            "5:7",
+            "2:3",
+            "9:16",
+            "1:2"
+          ],
+          "defaultAspectRatio": "1:1",
+          "steps": {
+            "default": 0,
+            "max": 0
+          },
+          "widthHeightDivisor": 1
+        },
+        "supportsWebSearch": false,
+        "supportsOptimizePromptThinking": false,
+        "supportsStyleReferences": false,
+        "description": "Generates detailed images up to 4K with precise composition, lifelike textures, and improved text rendering.",
+        "name": "Flux 3.1",
+        "offline": false,
+        "privacy": "anonymized",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "image"
+    },
+    {
+      "created": 1796342400,
+      "id": "flux-3-1-image-fast",
+      "model_spec": {
+        "pricing": {
+          "resolutions": {
+            "1K": {
+              "usd": 0.02,
+              "diem": 0.02
+            },
+            "2K": {
+              "usd": 0.05,
+              "diem": 0.05
+            },
+            "4K": {
+              "usd": 0.13,
+              "diem": 0.13
+            }
+          },
+          "upscale": {
+            "2x": {
+              "usd": 0.02,
+              "diem": 0.02
+            },
+            "4x": {
+              "usd": 0.08,
+              "diem": 0.08
+            }
+          }
+        },
+        "constraints": {
+          "promptCharacterLimit": 32000,
+          "defaultResolution": "1K",
+          "resolutions": [
+            "1K",
+            "2K",
+            "4K"
+          ],
+          "aspectRatios": [
+            "1:1",
+            "21:9",
+            "2:1",
+            "16:9",
+            "3:2",
+            "7:5",
+            "4:3",
+            "5:4",
+            "4:5",
+            "3:4",
+            "5:7",
+            "2:3",
+            "9:16",
+            "1:2"
+          ],
+          "defaultAspectRatio": "1:1",
+          "steps": {
+            "default": 0,
+            "max": 0
+          },
+          "widthHeightDivisor": 1
+        },
+        "supportsWebSearch": false,
+        "supportsOptimizePromptThinking": false,
+        "supportsStyleReferences": false,
+        "description": "A faster, lower-cost version of Flux 3.1 for high-volume image generation up to 4K.",
+        "name": "Flux 3.1 Fast",
         "offline": false,
         "privacy": "anonymized",
         "traits": []
@@ -23877,6 +24025,134 @@
         "supportsOptimizePromptThinking": false,
         "description": "Flux 3 Edit is Black Forest Labs' flagship image editor, made for precise local edits and multi-reference composition across up to 10 input images, with output up to 4K.",
         "name": "Flux 3",
+        "offline": false,
+        "privacy": "anonymized",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "inpaint"
+    },
+    {
+      "created": 1796342400,
+      "id": "flux-3-1-image-edit",
+      "model_spec": {
+        "pricing": {
+          "inpaint": {
+            "usd": 0.04,
+            "diem": 0.04
+          },
+          "resolutions": {
+            "1K": {
+              "usd": 0.04,
+              "diem": 0.04
+            },
+            "2K": {
+              "usd": 0.07,
+              "diem": 0.07
+            },
+            "4K": {
+              "usd": 0.33,
+              "diem": 0.33
+            }
+          }
+        },
+        "constraints": {
+          "aspectRatios": [
+            "auto",
+            "1:1",
+            "21:9",
+            "2:1",
+            "16:9",
+            "3:2",
+            "7:5",
+            "4:3",
+            "5:4",
+            "4:5",
+            "3:4",
+            "5:7",
+            "2:3",
+            "9:16",
+            "1:2"
+          ],
+          "promptCharacterLimit": 32000,
+          "combineImages": true,
+          "maxInputImages": 10,
+          "singleImageAspectRatio": true,
+          "defaultResolution": "1K",
+          "resolutions": [
+            "1K",
+            "2K",
+            "4K"
+          ]
+        },
+        "supportsOptimizePromptThinking": false,
+        "description": "Makes precise local edits and keeps subjects consistent across up to 10 reference images, with output up to 4K.",
+        "name": "Flux 3.1",
+        "offline": false,
+        "privacy": "anonymized",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "inpaint"
+    },
+    {
+      "created": 1796342400,
+      "id": "flux-3-1-image-fast-edit",
+      "model_spec": {
+        "pricing": {
+          "inpaint": {
+            "usd": 0.02,
+            "diem": 0.02
+          },
+          "resolutions": {
+            "1K": {
+              "usd": 0.02,
+              "diem": 0.02
+            },
+            "2K": {
+              "usd": 0.05,
+              "diem": 0.05
+            },
+            "4K": {
+              "usd": 0.13,
+              "diem": 0.13
+            }
+          }
+        },
+        "constraints": {
+          "aspectRatios": [
+            "auto",
+            "1:1",
+            "21:9",
+            "2:1",
+            "16:9",
+            "3:2",
+            "7:5",
+            "4:3",
+            "5:4",
+            "4:5",
+            "3:4",
+            "5:7",
+            "2:3",
+            "9:16",
+            "1:2"
+          ],
+          "promptCharacterLimit": 32000,
+          "combineImages": true,
+          "maxInputImages": 10,
+          "singleImageAspectRatio": true,
+          "defaultResolution": "1K",
+          "resolutions": [
+            "1K",
+            "2K",
+            "4K"
+          ]
+        },
+        "supportsOptimizePromptThinking": false,
+        "description": "A faster, lower-cost version of Flux 3.1 for image editing with up to 10 reference images and output up to 4K.",
+        "name": "Flux 3.1 Fast",
         "offline": false,
         "privacy": "anonymized",
         "traits": []
