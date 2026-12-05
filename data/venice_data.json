@@ -8480,8 +8480,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -8582,8 +8582,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -8687,8 +8687,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -8810,8 +8810,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -8866,8 +8866,8 @@
           ],
           "defaultAspectRatio": "auto",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -8938,8 +8938,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -9064,8 +9064,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -9189,8 +9189,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -9311,8 +9311,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -9433,8 +9433,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -9557,8 +9557,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -9605,8 +9605,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -9657,8 +9657,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -9710,8 +9710,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -9808,8 +9808,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -9925,8 +9925,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -9974,8 +9974,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1,
           "maxStyleReferences": 3,
@@ -10025,8 +10025,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1,
           "maxStyleReferences": 3,
@@ -10076,8 +10076,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1,
           "maxStyleReferences": 3,
@@ -10130,8 +10130,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1,
           "maxStyleReferences": 3,
@@ -10203,8 +10203,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -10254,8 +10254,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -10331,8 +10331,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -10405,8 +10405,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -10482,8 +10482,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -10543,8 +10543,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -10595,8 +10595,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -10647,8 +10647,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -10699,8 +10699,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -10753,8 +10753,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -10823,8 +10823,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -10876,8 +10876,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -10931,8 +10931,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -10983,8 +10983,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -11035,8 +11035,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -11103,8 +11103,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -11294,8 +11294,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -11504,8 +11504,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -11572,8 +11572,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -11637,8 +11637,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -11702,8 +11702,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -11767,8 +11767,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -11830,8 +11830,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
@@ -11893,8 +11893,8 @@
           ],
           "defaultAspectRatio": "1:1",
           "steps": {
-            "default": 20,
-            "max": 50
+            "default": 0,
+            "max": 0
           },
           "widthHeightDivisor": 1
         },
