@@ -10449,9 +10449,6 @@
             }
           }
         },
-        "model_sets": [
-          "venice_recommendations"
-        ],
         "constraints": {
           "promptCharacterLimit": 32768,
           "defaultResolution": "1K",
@@ -10562,6 +10559,83 @@
         "supportsStyleReferences": false,
         "description": "Nano Banana 2.1 is an update to Google's Gemini-based Nano Banana 2 image model, generating at up to 4K from prompts of up to 32,768 characters. It pairs with Nano Banana 2.1 Edit.",
         "name": "Nano Banana 2.1",
+        "offline": false,
+        "privacy": "anonymized",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "image"
+    },
+    {
+      "created": 1796688000,
+      "id": "nano-banana-3",
+      "model_spec": {
+        "pricing": {
+          "resolutions": {
+            "1K": {
+              "usd": 0.13,
+              "diem": 0.13
+            },
+            "2K": {
+              "usd": 0.14,
+              "diem": 0.14
+            },
+            "4K": {
+              "usd": 0.26,
+              "diem": 0.26
+            }
+          },
+          "upscale": {
+            "2x": {
+              "usd": 0.02,
+              "diem": 0.02
+            },
+            "4x": {
+              "usd": 0.08,
+              "diem": 0.08
+            }
+          }
+        },
+        "model_sets": [
+          "venice_recommendations"
+        ],
+        "constraints": {
+          "promptCharacterLimit": 32768,
+          "defaultResolution": "1K",
+          "resolutions": [
+            "1K",
+            "2K",
+            "4K"
+          ],
+          "aspectRatios": [
+            "1:1",
+            "5:4",
+            "4:3",
+            "3:2",
+            "16:9",
+            "21:9",
+            "4:1",
+            "8:1",
+            "4:5",
+            "3:4",
+            "2:3",
+            "9:16",
+            "1:4",
+            "1:8"
+          ],
+          "defaultAspectRatio": "1:1",
+          "steps": {
+            "default": 0,
+            "max": 0
+          },
+          "widthHeightDivisor": 1
+        },
+        "supportsWebSearch": true,
+        "supportsOptimizePromptThinking": false,
+        "supportsStyleReferences": false,
+        "description": "Nano Banana 3 is Google's latest Gemini-based image model, generating at up to 4K from prompts of up to 32,768 characters with precise color and font control. It pairs with Nano Banana 3 Edit.",
+        "name": "Nano Banana 3",
         "offline": false,
         "privacy": "anonymized",
         "traits": []
@@ -25048,6 +25122,77 @@
         "supportsOptimizePromptThinking": false,
         "description": "Nano Banana 2.1 Edit uses Google's Gemini-based Nano Banana 2.1 to edit images from a text instruction, combining up to 14 input images at up to 4K with fast turnaround.",
         "name": "Nano Banana 2.1",
+        "offline": false,
+        "privacy": "anonymized",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "inpaint"
+    },
+    {
+      "created": 1796688000,
+      "id": "nano-banana-3-edit",
+      "model_spec": {
+        "pricing": {
+          "inpaint": {
+            "usd": 0.13,
+            "diem": 0.13
+          },
+          "resolutions": {
+            "1K": {
+              "usd": 0.13,
+              "diem": 0.13
+            },
+            "2K": {
+              "usd": 0.15,
+              "diem": 0.15
+            },
+            "4K": {
+              "usd": 0.28,
+              "diem": 0.28
+            }
+          },
+          "inputImages": {
+            "included": 1,
+            "additional": {
+              "usd": 0.0023000000000000004,
+              "diem": 0.0023000000000000004
+            }
+          }
+        },
+        "constraints": {
+          "aspectRatios": [
+            "auto",
+            "1:1",
+            "5:4",
+            "4:3",
+            "3:2",
+            "16:9",
+            "21:9",
+            "4:1",
+            "8:1",
+            "4:5",
+            "3:4",
+            "2:3",
+            "9:16",
+            "1:4",
+            "1:8"
+          ],
+          "promptCharacterLimit": 32768,
+          "combineImages": true,
+          "maxInputImages": 14,
+          "singleImageAspectRatio": true,
+          "defaultResolution": "1K",
+          "resolutions": [
+            "1K",
+            "2K",
+            "4K"
+          ]
+        },
+        "supportsOptimizePromptThinking": false,
+        "description": "Nano Banana 3 Edit uses Google's Gemini-based Nano Banana 3 to edit images from a text instruction, combining up to 14 input images at up to 4K.",
+        "name": "Nano Banana 3",
         "offline": false,
         "privacy": "anonymized",
         "traits": []
