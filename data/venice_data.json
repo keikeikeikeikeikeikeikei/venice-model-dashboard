@@ -9817,7 +9817,8 @@
         "modelSource": "https://huggingface.co/tencent/HunyuanImage-3.0-Instruct",
         "offline": false,
         "privacy": "private",
-        "traits": []
+        "traits": [],
+        "uncensored": true
       },
       "object": "model",
       "owned_by": "venice.ai",
