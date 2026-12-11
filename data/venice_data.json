@@ -13480,6 +13480,7 @@
           "audio_configurable": true,
           "audio_input": false,
           "per_reference_audio": false,
+          "reference_video_plus_output_max_seconds": 30,
           "video_input": false,
           "prompt_character_limit": 20000,
           "reference_image_min_short_side_pixels": 240
@@ -13646,6 +13647,7 @@
           "audio_configurable": true,
           "audio_input": false,
           "per_reference_audio": false,
+          "reference_video_plus_output_max_seconds": 30,
           "video_input": false,
           "prompt_character_limit": 20000,
           "reference_image_min_short_side_pixels": 240
@@ -13812,6 +13814,7 @@
           "audio_configurable": true,
           "audio_input": false,
           "per_reference_audio": false,
+          "reference_video_plus_output_max_seconds": 30,
           "video_input": false,
           "prompt_character_limit": 20000,
           "reference_image_min_short_side_pixels": 240
@@ -13978,6 +13981,7 @@
           "audio_configurable": true,
           "audio_input": false,
           "per_reference_audio": false,
+          "reference_video_plus_output_max_seconds": 30,
           "video_input": false,
           "prompt_character_limit": 20000,
           "reference_image_min_short_side_pixels": 240
