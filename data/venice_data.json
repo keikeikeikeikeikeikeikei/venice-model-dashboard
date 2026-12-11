@@ -7174,6 +7174,87 @@
     },
     {
       "context_length": 1050000,
+      "created": 1796947200,
+      "id": "openai-gpt-63-astra",
+      "model_spec": {
+        "pricing": {
+          "input": {
+            "usd": 8,
+            "diem": 8
+          },
+          "cache_input": {
+            "usd": 0.4,
+            "diem": 0.4
+          },
+          "cache_write": {
+            "usd": 10,
+            "diem": 10
+          },
+          "output": {
+            "usd": 40,
+            "diem": 40
+          },
+          "extended": {
+            "context_token_threshold": 272000,
+            "input": {
+              "usd": 16,
+              "diem": 16
+            },
+            "output": {
+              "usd": 60,
+              "diem": 60
+            },
+            "cache_input": {
+              "usd": 0.8,
+              "diem": 0.8
+            },
+            "cache_write": {
+              "usd": 20,
+              "diem": 20
+            }
+          }
+        },
+        "availableContextTokens": 1050000,
+        "maxCompletionTokens": 128000,
+        "capabilities": {
+          "optimizedForCode": false,
+          "quantization": "not-available",
+          "supportsAudioInput": false,
+          "supportsFunctionCalling": true,
+          "supportsLogProbs": false,
+          "supportsMultipleImages": true,
+          "maxImages": 10,
+          "supportsReasoning": true,
+          "supportsReasoningEffort": true,
+          "reasoningEffortOptions": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultReasoningEffort": "high",
+          "supportsResponseSchema": true,
+          "supportsTeeAttestation": false,
+          "supportsE2EE": false,
+          "supportsVideoInput": false,
+          "supportsVision": true,
+          "supportsWebSearch": true,
+          "supportsXSearch": false
+        },
+        "description": "GPT-6.3 Astra is the flagship model in OpenAI's GPT-6.3 series, built for the hardest projects. It is suited for real-world engineering, professional work, and scientific research, with stronger visual reasoning for websites, slideshows, and 3D designs. It has a 1.05M token context window (922K input, 128K output) and support for text and image inputs.",
+        "name": "GPT-6.3 Astra",
+        "modelSource": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+        "offline": false,
+        "privacy": "anonymized",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "text"
+    },
+    {
+      "context_length": 1050000,
       "created": 1794873600,
       "id": "openai-gpt-62-sol",
       "model_spec": {
