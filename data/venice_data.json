@@ -5228,7 +5228,7 @@
         "name": "Abliterated Large V2",
         "modelSource": "https://docs.abliteration.ai/models",
         "offline": false,
-        "privacy": "anonymized",
+        "privacy": "private",
         "traits": [],
         "uncensored": true
       },
@@ -5279,7 +5279,7 @@
         "name": "Abliterated Large Flash",
         "modelSource": "https://docs.abliteration.ai/models",
         "offline": false,
-        "privacy": "anonymized",
+        "privacy": "private",
         "traits": [],
         "uncensored": true
       },
