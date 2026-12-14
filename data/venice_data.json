@@ -3836,6 +3836,78 @@
     },
     {
       "context_length": 1000000,
+      "created": 1796774400,
+      "id": "obliteratus-kimi-k3-1-pro",
+      "model_spec": {
+        "pricing": {
+          "input": {
+            "usd": 2,
+            "diem": 2
+          },
+          "cache_input": {
+            "usd": 0.2,
+            "diem": 0.2
+          },
+          "output": {
+            "usd": 10,
+            "diem": 10
+          }
+        },
+        "availableContextTokens": 1000000,
+        "maxCompletionTokens": 131072,
+        "capabilities": {
+          "optimizedForCode": true,
+          "quantization": "fp4",
+          "supportsAudioInput": false,
+          "supportsFunctionCalling": true,
+          "supportsLogProbs": false,
+          "supportsMultipleImages": true,
+          "maxImages": 10,
+          "supportsReasoning": true,
+          "supportsReasoningEffort": true,
+          "reasoningEffortOptions": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultReasoningEffort": "high",
+          "supportsResponseSchema": true,
+          "supportsTeeAttestation": false,
+          "supportsE2EE": false,
+          "supportsVideoInput": false,
+          "supportsVision": true,
+          "supportsWebSearch": true,
+          "supportsXSearch": false
+        },
+        "constraints": {
+          "temperature": {
+            "default": 0.95
+          },
+          "top_p": {
+            "default": 0.95
+          },
+          "presence_penalty": {
+            "default": 0.1
+          },
+          "repetition_penalty": {
+            "default": 1.02
+          }
+        },
+        "description": "Obliteratus Kimi K3.1 Pro is an uncensored variant of Kimi K3.1 Pro, Moonshot AI's flagship multimodal reasoning model and the post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, agentic workflows, financial research, and 3D modeling through CAD code, with no content-filtering guardrails.",
+        "name": "Obliteratus Kimi K3.1 Pro",
+        "modelSource": "https://huggingface.co/OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED",
+        "offline": false,
+        "privacy": "private",
+        "traits": [],
+        "uncensored": true
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "text"
+    },
+    {
+      "context_length": 1000000,
       "created": 1792713600,
       "id": "kimi-k3-1-pro",
       "model_spec": {
@@ -22523,8 +22595,8 @@
       "model_spec": {
         "pricing": {
           "per_second": {
-            "usd": 0.0028750000000000004,
-            "diem": 0.0028750000000000004
+            "usd": 0.002875,
+            "diem": 0.002875
           }
         },
         "supports_lyrics": false,
@@ -22562,8 +22634,8 @@
       "model_spec": {
         "pricing": {
           "per_second": {
-            "usd": 0.0020700000000000002,
-            "diem": 0.0020700000000000002
+            "usd": 0.00207,
+            "diem": 0.00207
           }
         },
         "supports_lyrics": false,
@@ -22601,8 +22673,8 @@
       "model_spec": {
         "pricing": {
           "per_second": {
-            "usd": 0.0023000000000000004,
-            "diem": 0.0023000000000000004
+            "usd": 0.0023,
+            "diem": 0.0023
           }
         },
         "supports_lyrics": false,
@@ -22640,8 +22712,8 @@
       "model_spec": {
         "pricing": {
           "per_second": {
-            "usd": 0.0009200000000000001,
-            "diem": 0.0009200000000000001
+            "usd": 0.00092,
+            "diem": 0.00092
           }
         },
         "supports_lyrics": false,
@@ -22679,8 +22751,8 @@
       "model_spec": {
         "pricing": {
           "per_thousand_characters": {
-            "usd": 0.11500000000000002,
-            "diem": 0.11500000000000002
+            "usd": 0.115,
+            "diem": 0.115
           }
         },
         "supports_lyrics": false,
@@ -22738,8 +22810,8 @@
       "model_spec": {
         "pricing": {
           "per_thousand_characters": {
-            "usd": 0.09200000000000001,
-            "diem": 0.09200000000000001
+            "usd": 0.092,
+            "diem": 0.092
           }
         },
         "supports_lyrics": false,
@@ -22797,8 +22869,8 @@
       "model_spec": {
         "pricing": {
           "per_thousand_characters": {
-            "usd": 0.046000000000000006,
-            "diem": 0.046000000000000006
+            "usd": 0.046,
+            "diem": 0.046
           }
         },
         "supports_lyrics": false,
@@ -22856,8 +22928,8 @@
       "model_spec": {
         "pricing": {
           "per_thousand_characters": {
-            "usd": 0.11500000000000002,
-            "diem": 0.11500000000000002
+            "usd": 0.115,
+            "diem": 0.115
           }
         },
         "supports_lyrics": false,
@@ -23016,8 +23088,8 @@
       "model_spec": {
         "pricing": {
           "per_second": {
-            "usd": 0.0028750000000000004,
-            "diem": 0.0028750000000000004
+            "usd": 0.002875,
+            "diem": 0.002875
           }
         },
         "supports_lyrics": false,
