@@ -812,7 +812,7 @@
     <div class="container">
         <header>
             <h1>Venice Model Pricing</h1>
-            <div class="meta">Generated from Live API Data (2026-12-15 02:56)</div>
+            <div class="meta">Generated from Live API Data (2026-12-15 08:56)</div>
         </header>
 
         <div class="controls">
@@ -5480,6 +5480,63 @@
         "description": "DeepSeek V4.1 Flash is a multimodal Mixture-of-Experts model with 552B backbone parameters (8B active on input, 16B on output) and a 1M-token context window. It natively processes images and text, with strong reasoning, coding, and agentic performance.",
         "name": "DeepSeek v4.1 Flash (1017)",
         "modelSource": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "offline": false,
+        "privacy": "private",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "text"
+    },
+    {
+      "context_length": 1000000,
+      "created": 1797206400,
+      "id": "deepseek-v4-1-flash-1214",
+      "model_spec": {
+        "pricing": {
+          "input": {
+            "usd": 0.15,
+            "diem": 0.15
+          },
+          "cache_input": {
+            "usd": 0.0075,
+            "diem": 0.0075
+          },
+          "output": {
+            "usd": 0.6,
+            "diem": 0.6
+          }
+        },
+        "availableContextTokens": 1000000,
+        "maxCompletionTokens": 262144,
+        "capabilities": {
+          "optimizedForCode": true,
+          "quantization": "fp8",
+          "supportsAudioInput": false,
+          "supportsFunctionCalling": true,
+          "supportsLogProbs": false,
+          "supportsMultipleImages": true,
+          "maxImages": 10,
+          "supportsReasoning": true,
+          "supportsReasoningEffort": true,
+          "reasoningEffortOptions": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultReasoningEffort": "high",
+          "supportsResponseSchema": true,
+          "supportsTeeAttestation": false,
+          "supportsE2EE": false,
+          "supportsVideoInput": false,
+          "supportsVision": true,
+          "supportsWebSearch": true,
+          "supportsXSearch": false
+        },
+        "description": "DeepSeek V4.1 Flash is a multimodal Mixture-of-Experts model with 552B backbone parameters (8B active on input, 16B on output) and a 1M-token context window. It natively processes images and text, with strong reasoning, coding, and agentic performance.",
+        "name": "DeepSeek V4.1 Flash (1214)",
+        "modelSource": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "offline": false,
         "privacy": "private",
         "traits": []
