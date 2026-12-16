@@ -812,7 +812,7 @@
     <div class="container">
         <header>
             <h1>Venice Model Pricing</h1>
-            <div class="meta">Generated from Live API Data (2026-12-16 03:37)</div>
+            <div class="meta">Generated from Live API Data (2026-12-16 09:38)</div>
         </header>
 
         <div class="controls">
@@ -5476,6 +5476,12 @@
           "supportsVision": true,
           "supportsWebSearch": true,
           "supportsXSearch": false
+        },
+        "deprecation": {
+          "autoRemap": true,
+          "date": "2026-12-29T00:00:00.000Z",
+          "removesAt": "2026-12-29T00:00:00.000Z",
+          "replacementModelId": "deepseek-v4-1-flash-1214"
         },
         "description": "DeepSeek V4.1 Flash is a multimodal Mixture-of-Experts model with 552B backbone parameters (8B active on input, 16B on output) and a 1M-token context window. It natively processes images and text, with strong reasoning, coding, and agentic performance.",
         "name": "DeepSeek v4.1 Flash (1017)",
@@ -19847,6 +19853,183 @@
       "object": "model",
       "owned_by": "venice.ai",
       "type": "video"
+    },
+    {
+      "created": 1797292800,
+      "id": "kling-v4-5-preview-text-to-video",
+      "model_spec": {
+        "privacy": "anonymized",
+        "constraints": {
+          "model_type": "text-to-video",
+          "aspect_ratios": [
+            "auto",
+            "21:9",
+            "16:9",
+            "4:3",
+            "1:1",
+            "3:4",
+            "9:16"
+          ],
+          "resolutions": [
+            "480p",
+            "1080p"
+          ],
+          "durations": [
+            "3s",
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "10s",
+            "11s",
+            "12s",
+            "13s",
+            "14s",
+            "15s",
+            "16s",
+            "17s",
+            "18s",
+            "19s",
+            "20s",
+            "21s",
+            "22s",
+            "23s",
+            "24s",
+            "25s",
+            "26s",
+            "27s",
+            "28s",
+            "29s",
+            "30s",
+            "31s",
+            "32s",
+            "33s",
+            "34s",
+            "35s",
+            "36s",
+            "37s",
+            "38s",
+            "39s",
+            "40s",
+            "41s",
+            "42s",
+            "43s",
+            "44s",
+            "45s"
+          ],
+          "audio": true,
+          "audio_configurable": false,
+          "audio_input": false,
+          "per_reference_audio": false,
+          "video_input": false,
+          "prompt_character_limit": 52000
+        },
+        "model_sets": [
+          "audio",
+          "high_resolution",
+          "long_duration",
+          "cinematic",
+          "photorealistic"
+        ],
+        "description": "Generate 3- to 45-second videos from text at 480p or 1080p with native audio.",
+        "name": "Kling 4.5 Preview",
+        "offline": false,
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "video",
+      "pricing": {
+        "base_price_usd": 0.74
+      }
+    },
+    {
+      "created": 1797292800,
+      "id": "kling-v4-5-preview-image-to-video",
+      "model_spec": {
+        "privacy": "anonymized",
+        "constraints": {
+          "model_type": "image-to-video",
+          "aspect_ratios": [],
+          "resolutions": [
+            "480p",
+            "1080p"
+          ],
+          "durations": [
+            "3s",
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "10s",
+            "11s",
+            "12s",
+            "13s",
+            "14s",
+            "15s",
+            "16s",
+            "17s",
+            "18s",
+            "19s",
+            "20s",
+            "21s",
+            "22s",
+            "23s",
+            "24s",
+            "25s",
+            "26s",
+            "27s",
+            "28s",
+            "29s",
+            "30s",
+            "31s",
+            "32s",
+            "33s",
+            "34s",
+            "35s",
+            "36s",
+            "37s",
+            "38s",
+            "39s",
+            "40s",
+            "41s",
+            "42s",
+            "43s",
+            "44s",
+            "45s"
+          ],
+          "audio": true,
+          "audio_configurable": false,
+          "audio_input": false,
+          "per_reference_audio": false,
+          "video_input": false,
+          "prompt_character_limit": 52000,
+          "reference_image_min_short_side_pixels": 300,
+          "reference_image_min_aspect_ratio": 0.4,
+          "reference_image_max_aspect_ratio": 2.5
+        },
+        "model_sets": [
+          "audio",
+          "high_resolution",
+          "long_duration",
+          "cinematic",
+          "photorealistic"
+        ],
+        "description": "Animate a start frame, an end frame or both, with an optional prompt. Generate 3- to 45-second videos at 480p or 1080p.",
+        "name": "Kling 4.5 Preview",
+        "offline": false,
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "video",
+      "pricing": {
+        "base_price_usd": 0.74
+      }
     },
     {
       "created": 1764806400,
