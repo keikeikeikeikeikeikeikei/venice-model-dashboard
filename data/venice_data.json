@@ -13759,7 +13759,8 @@
           "uncensored",
           "high_resolution",
           "audio",
-          "long_duration"
+          "long_duration",
+          "venice_recommendations"
         ],
         "description": "Wan 3.0 Prime is a high-speed version of Alibaba's Wan 3.0, generating 2- to 30-second clips at up to 1080p from text much faster, with optional native audio.",
         "name": "Wan 3.0 Prime",
@@ -13815,7 +13816,8 @@
           "uncensored",
           "high_resolution",
           "audio",
-          "long_duration"
+          "long_duration",
+          "venice_recommendations"
         ],
         "description": "Wan 3.0 Prime's image-to-video variant quickly animates a strict first frame, or a first-and-last-frame pair, into a 2- to 30-second clip at up to 1080p.",
         "name": "Wan 3.0 Prime",
@@ -13872,7 +13874,8 @@
           "uncensored",
           "high_resolution",
           "audio",
-          "long_duration"
+          "long_duration",
+          "venice_recommendations"
         ],
         "description": "Wan 3.0 Prime Reference is the high-speed reference variant of Wan 3.0, building 2- to 30-second clips at up to 1080p from reference images, videos and audio with consistent subjects.",
         "name": "Wan 3.0 Prime Reference",
