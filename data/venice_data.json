@@ -3841,16 +3841,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 1,
-            "diem": 1
+            "usd": 2,
+            "diem": 2
           },
           "cache_input": {
-            "usd": 0.1,
-            "diem": 0.1
+            "usd": 0.2,
+            "diem": 0.2
           },
           "output": {
-            "usd": 5,
-            "diem": 5
+            "usd": 10,
+            "diem": 10
           }
         },
         "availableContextTokens": 1000000,
@@ -14685,6 +14685,14 @@
     {
       "created": 1796601600,
       "id": "happywan-prime-text-to-video",
+      "capabilities": {
+        "supportsHdr": true
+      },
+      "settings": {
+        "hdrResolutions": [
+          "4k"
+        ]
+      },
       "model_spec": {
         "privacy": "anonymized",
         "constraints": {
@@ -14695,12 +14703,18 @@
             "4:3",
             "1:1",
             "3:4",
-            "9:16"
+            "9:16",
+            "17:9"
           ],
           "resolutions": [
+            "4k",
             "1080p",
             "720p",
             "480p"
+          ],
+          "supportsHdr": true,
+          "hdrResolutions": [
+            "4k"
           ],
           "durations": [
             "2s",
@@ -14758,9 +14772,10 @@
         "model_sets": [
           "high_resolution",
           "audio",
-          "long_duration"
+          "long_duration",
+          "ultra_high_resolution"
         ],
-        "description": "HappyWan Prime is a high-speed version of HappyWan, generating clips up to 45 seconds at up to 1080p from text much faster, with native audio.",
+        "description": "HappyWan Prime quickly turns text into clips up to 45 seconds long at up to 4K, with native audio.",
         "name": "HappyWan Prime",
         "offline": false,
         "traits": []
@@ -14775,6 +14790,14 @@
     {
       "created": 1796601600,
       "id": "happywan-prime-image-to-video",
+      "capabilities": {
+        "supportsHdr": true
+      },
+      "settings": {
+        "hdrResolutions": [
+          "4k"
+        ]
+      },
       "model_spec": {
         "privacy": "anonymized",
         "constraints": {
@@ -14789,9 +14812,14 @@
             "9:16"
           ],
           "resolutions": [
+            "4k",
             "1080p",
             "720p",
             "480p"
+          ],
+          "supportsHdr": true,
+          "hdrResolutions": [
+            "4k"
           ],
           "durations": [
             "2s",
@@ -14852,9 +14880,10 @@
         "model_sets": [
           "high_resolution",
           "audio",
-          "long_duration"
+          "long_duration",
+          "ultra_high_resolution"
         ],
-        "description": "HappyWan Prime quickly animates a first frame, a last frame, or both into a clip up to 45 seconds at up to 1080p, with native audio.",
+        "description": "HappyWan Prime quickly animates a first frame, a last frame, or both into a clip up to 45 seconds long at up to 4K, with native audio.",
         "name": "HappyWan Prime",
         "offline": false,
         "traits": []
@@ -14869,6 +14898,14 @@
     {
       "created": 1796601600,
       "id": "happywan-prime-reference-to-video",
+      "capabilities": {
+        "supportsHdr": true
+      },
+      "settings": {
+        "hdrResolutions": [
+          "4k"
+        ]
+      },
       "model_spec": {
         "privacy": "anonymized",
         "constraints": {
@@ -14880,12 +14917,18 @@
             "4:3",
             "1:1",
             "3:4",
-            "9:16"
+            "9:16",
+            "17:9"
           ],
           "resolutions": [
+            "4k",
             "1080p",
             "720p",
             "480p"
+          ],
+          "supportsHdr": true,
+          "hdrResolutions": [
+            "4k"
           ],
           "durations": [
             "2s",
@@ -14946,9 +14989,10 @@
         "model_sets": [
           "high_resolution",
           "audio",
-          "long_duration"
+          "long_duration",
+          "ultra_high_resolution"
         ],
-        "description": "HappyWan Prime Reference quickly generates clips up to 45 seconds at up to 1080p from reference images, video, and audio, with native audio.",
+        "description": "HappyWan Prime Reference quickly generates clips up to 45 seconds long at up to 4K from reference images, video, and audio, with native audio.",
         "name": "HappyWan Prime Reference",
         "offline": false,
         "traits": []
@@ -14963,6 +15007,14 @@
     {
       "created": 1796601600,
       "id": "happywan-prime-video-to-video",
+      "capabilities": {
+        "supportsHdr": true
+      },
+      "settings": {
+        "hdrResolutions": [
+          "4k"
+        ]
+      },
       "model_spec": {
         "privacy": "anonymized",
         "constraints": {
@@ -14971,9 +15023,14 @@
             "adaptive"
           ],
           "resolutions": [
+            "4k",
             "1080p",
             "720p",
             "480p"
+          ],
+          "supportsHdr": true,
+          "hdrResolutions": [
+            "4k"
           ],
           "durations": [
             "Auto"
@@ -14991,9 +15048,10 @@
         "model_sets": [
           "high_resolution",
           "audio",
-          "long_duration"
+          "long_duration",
+          "ultra_high_resolution"
         ],
-        "description": "HappyWan Prime Edit quickly changes an existing clip from text instructions, with optional reference images and audio, at up to 1080p.",
+        "description": "HappyWan Prime Edit quickly changes an existing clip at up to 4K using text instructions and optional reference images and audio.",
         "name": "HappyWan Prime Edit",
         "offline": false,
         "traits": []
@@ -15005,6 +15063,14 @@
     {
       "created": 1796601600,
       "id": "happywan-prime-extend-video",
+      "capabilities": {
+        "supportsHdr": true
+      },
+      "settings": {
+        "hdrResolutions": [
+          "4k"
+        ]
+      },
       "model_spec": {
         "privacy": "anonymized",
         "constraints": {
@@ -15013,9 +15079,14 @@
             "adaptive"
           ],
           "resolutions": [
+            "4k",
             "1080p",
             "720p",
             "480p"
+          ],
+          "supportsHdr": true,
+          "hdrResolutions": [
+            "4k"
           ],
           "durations": [
             "2s",
@@ -15076,9 +15147,10 @@
         "model_sets": [
           "high_resolution",
           "audio",
-          "long_duration"
+          "long_duration",
+          "ultra_high_resolution"
         ],
-        "description": "HappyWan Prime Extend quickly continues an existing clip forward or backward, generating up to 45 seconds of new footage at up to 1080p.",
+        "description": "HappyWan Prime Extend quickly continues an existing clip forward or backward with up to 45 seconds of new footage at up to 4K.",
         "name": "HappyWan Prime Extend",
         "offline": false,
         "traits": []
@@ -19201,6 +19273,350 @@
       "pricing": {
         "base_price_usd": 0.74
       }
+    },
+    {
+      "created": 1797465600,
+      "id": "muse-video-2-text-to-video",
+      "model_spec": {
+        "privacy": "anonymized",
+        "constraints": {
+          "model_type": "text-to-video",
+          "aspect_ratios": [
+            "16:9",
+            "9:16",
+            "1:1",
+            "4:3",
+            "3:4",
+            "21:9"
+          ],
+          "resolutions": [
+            "720p"
+          ],
+          "durations": [
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "10s",
+            "11s",
+            "12s",
+            "13s",
+            "14s",
+            "15s",
+            "16s",
+            "17s",
+            "18s",
+            "19s",
+            "20s",
+            "21s",
+            "22s",
+            "23s",
+            "24s",
+            "25s",
+            "26s",
+            "27s",
+            "28s",
+            "29s",
+            "30s"
+          ],
+          "audio": true,
+          "audio_configurable": false,
+          "audio_input": false,
+          "per_reference_audio": false,
+          "video_input": false,
+          "prompt_character_limit": 10000
+        },
+        "model_sets": [
+          "audio",
+          "long_duration",
+          "cinematic"
+        ],
+        "description": "Turn a scene description into a 4–30 second video at 720p with dialogue, music and sound effects.",
+        "name": "Muse Video 2",
+        "offline": false,
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "video",
+      "pricing": {
+        "base_price_usd": 0.2
+      }
+    },
+    {
+      "created": 1797465600,
+      "id": "muse-video-2-image-to-video",
+      "model_spec": {
+        "privacy": "anonymized",
+        "constraints": {
+          "model_type": "image-to-video",
+          "aspect_ratios": [
+            "auto",
+            "16:9",
+            "9:16",
+            "1:1",
+            "4:3",
+            "3:4",
+            "21:9"
+          ],
+          "resolutions": [
+            "720p"
+          ],
+          "durations": [
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "10s",
+            "11s",
+            "12s",
+            "13s",
+            "14s",
+            "15s",
+            "16s",
+            "17s",
+            "18s",
+            "19s",
+            "20s",
+            "21s",
+            "22s",
+            "23s",
+            "24s",
+            "25s",
+            "26s",
+            "27s",
+            "28s",
+            "29s",
+            "30s"
+          ],
+          "audio": true,
+          "audio_configurable": false,
+          "audio_input": false,
+          "per_reference_audio": false,
+          "video_input": false,
+          "prompt_character_limit": 9964
+        },
+        "model_sets": [
+          "audio",
+          "long_duration",
+          "cinematic"
+        ],
+        "description": "Animate an image from its first frame with camera movement, dialogue and sound effects.",
+        "name": "Muse Video 2",
+        "offline": false,
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "video",
+      "pricing": {
+        "base_price_usd": 0.2
+      }
+    },
+    {
+      "created": 1797465600,
+      "id": "muse-video-2-reference-to-video",
+      "model_spec": {
+        "privacy": "anonymized",
+        "constraints": {
+          "model_type": "image-to-video",
+          "aspect_ratios": [
+            "16:9",
+            "9:16",
+            "1:1",
+            "4:3",
+            "3:4",
+            "21:9"
+          ],
+          "resolutions": [
+            "720p"
+          ],
+          "durations": [
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "10s",
+            "11s",
+            "12s",
+            "13s",
+            "14s",
+            "15s",
+            "16s",
+            "17s",
+            "18s",
+            "19s",
+            "20s",
+            "21s",
+            "22s",
+            "23s",
+            "24s",
+            "25s",
+            "26s",
+            "27s",
+            "28s",
+            "29s",
+            "30s"
+          ],
+          "audio": true,
+          "audio_configurable": false,
+          "audio_input": false,
+          "per_reference_audio": false,
+          "video_input": false,
+          "prompt_character_limit": 10000
+        },
+        "model_sets": [
+          "audio",
+          "long_duration",
+          "cinematic"
+        ],
+        "description": "Guide a scene with up to 20 images and five voice or music clips. Only the first 30 seconds of each audio clip are used.",
+        "name": "Muse Video 2 Reference",
+        "offline": false,
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "video",
+      "pricing": {
+        "base_price_usd": 0.2
+      }
+    },
+    {
+      "created": 1797465600,
+      "id": "muse-video-2-extend-video",
+      "model_spec": {
+        "privacy": "anonymized",
+        "constraints": {
+          "model_type": "video",
+          "aspect_ratios": [
+            "auto",
+            "16:9",
+            "9:16"
+          ],
+          "resolutions": [
+            "720p"
+          ],
+          "durations": [
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "10s",
+            "11s",
+            "12s",
+            "13s",
+            "14s",
+            "15s",
+            "16s",
+            "17s",
+            "18s",
+            "19s",
+            "20s",
+            "21s",
+            "22s",
+            "23s",
+            "24s",
+            "25s",
+            "26s",
+            "27s",
+            "28s",
+            "29s",
+            "30s"
+          ],
+          "audio": true,
+          "audio_configurable": false,
+          "audio_input": false,
+          "per_reference_audio": false,
+          "video_input": true,
+          "prompt_character_limit": 10000
+        },
+        "model_sets": [
+          "audio",
+          "long_duration",
+          "cinematic"
+        ],
+        "description": "Continue a video from its last frame. Only the new 4–30 second clip is returned.",
+        "name": "Muse Video 2 Extend",
+        "offline": false,
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "video"
+    },
+    {
+      "created": 1797465600,
+      "id": "muse-video-2-video-to-video",
+      "model_spec": {
+        "privacy": "anonymized",
+        "constraints": {
+          "model_type": "video",
+          "aspect_ratios": [
+            "auto",
+            "16:9",
+            "9:16"
+          ],
+          "resolutions": [
+            "720p"
+          ],
+          "durations": [
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "10s",
+            "11s",
+            "12s",
+            "13s",
+            "14s",
+            "15s",
+            "16s",
+            "17s",
+            "18s",
+            "19s",
+            "20s",
+            "21s",
+            "22s",
+            "23s",
+            "24s",
+            "25s",
+            "26s",
+            "27s",
+            "28s",
+            "29s",
+            "30s"
+          ],
+          "audio": true,
+          "audio_configurable": false,
+          "audio_input": false,
+          "per_reference_audio": false,
+          "video_input": true,
+          "prompt_character_limit": 10000
+        },
+        "model_sets": [
+          "audio",
+          "long_duration",
+          "cinematic"
+        ],
+        "description": "Restyle a clip or change its subjects, motion or sound. Use up to five videos totaling 30 seconds.",
+        "name": "Muse Video 2 Edit",
+        "offline": false,
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "video"
     },
     {
       "created": 1764806400,
