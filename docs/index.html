@@ -812,7 +812,7 @@
     <div class="container">
         <header>
             <h1>Venice Model Pricing</h1>
-            <div class="meta">Generated from Live API Data (2026-12-17 03:04)</div>
+            <div class="meta">Generated from Live API Data (2026-12-17 09:04)</div>
         </header>
 
         <div class="controls">
@@ -5239,6 +5239,11 @@
           "supportsWebSearch": true,
           "supportsXSearch": false
         },
+        "deprecation": {
+          "autoRemap": false,
+          "date": "2026-12-28T00:00:00.000Z",
+          "removesAt": "2026-12-28T00:00:00.000Z"
+        },
         "description": "DeepSeek V4 Pro is a 1.6T-parameter Mixture-of-Experts model with 49B active parameters and a 1M-token context window. Built for advanced reasoning, coding, and long-horizon agentic workflows with a hybrid attention system for efficient long-context processing.",
         "name": "DeepSeek V4 Pro",
         "modelSource": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
@@ -5995,6 +6000,11 @@
           "supportsWebSearch": true,
           "supportsXSearch": false
         },
+        "deprecation": {
+          "autoRemap": false,
+          "date": "2026-12-28T00:00:00.000Z",
+          "removesAt": "2026-12-28T00:00:00.000Z"
+        },
         "description": "DeepSeek V4 Flash 0731 follows the 0423 release of DeepSeek V4 Flash, an efficiency-optimized 284B-parameter Mixture-of-Experts model with 13B active parameters and a 1M-token context window. Tuned for fast inference and high-throughput workloads while maintaining strong reasoning and coding performance.",
         "name": "DeepSeek V4 Flash 0731 Fast",
         "modelSource": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -6297,6 +6307,57 @@
         },
         "description": "Abliterated Large Flash is Abliteration AI's unrestricted multimodal model, based on DeepSeek V4.1 Flash and further abliterated. It has 552B backbone parameters (8B active on input, 16B on output) and a 1M-token context window. It natively processes images and text, with strong reasoning, coding, and agentic performance and no content-filtering guardrails.",
         "name": "Abliterated Large Flash",
+        "modelSource": "https://docs.abliteration.ai/models",
+        "offline": false,
+        "privacy": "private",
+        "traits": [],
+        "uncensored": true
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "text"
+    },
+    {
+      "context_length": 1000000,
+      "created": 1797379200,
+      "id": "abliteration-abliterated-model-large-flash-v2",
+      "model_spec": {
+        "pricing": {
+          "input": {
+            "usd": 1.25,
+            "diem": 1.25
+          },
+          "cache_input": {
+            "usd": 0.125,
+            "diem": 0.125
+          },
+          "output": {
+            "usd": 2.5,
+            "diem": 2.5
+          }
+        },
+        "availableContextTokens": 1000000,
+        "maxCompletionTokens": 131072,
+        "capabilities": {
+          "optimizedForCode": true,
+          "quantization": "fp8",
+          "supportsAudioInput": false,
+          "supportsFunctionCalling": true,
+          "supportsLogProbs": false,
+          "supportsMultipleImages": true,
+          "maxImages": 10,
+          "supportsReasoning": true,
+          "supportsReasoningEffort": false,
+          "supportsResponseSchema": true,
+          "supportsTeeAttestation": false,
+          "supportsE2EE": false,
+          "supportsVideoInput": false,
+          "supportsVision": true,
+          "supportsWebSearch": true,
+          "supportsXSearch": false
+        },
+        "description": "Abliterated Large Flash v2 is Abliteration AI's unrestricted multimodal model, based on DeepSeek V4.1 Flash and further abliterated. It has 552B backbone parameters (8B active on input, 16B on output) and a 1M-token context window. It natively processes images and text, with strong reasoning, coding, and agentic performance and no content-filtering guardrails.",
+        "name": "Abliterated Large Flash v2",
         "modelSource": "https://docs.abliteration.ai/models",
         "offline": false,
         "privacy": "private",
@@ -8734,15 +8795,7 @@
           "supportsLogProbs": false,
           "supportsMultipleImages": false,
           "supportsReasoning": true,
-          "supportsReasoningEffort": true,
-          "reasoningEffortOptions": [
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ],
-          "defaultReasoningEffort": "medium",
+          "supportsReasoningEffort": false,
           "supportsResponseSchema": true,
           "supportsTeeAttestation": false,
           "supportsE2EE": false,
@@ -17962,7 +18015,8 @@
           "long_duration",
           "cinematic",
           "photorealistic",
-          "venice_recommendations"
+          "venice_recommendations",
+          "fast"
         ],
         "description": "MiniMax H3 Max R2V generates 5- to 15-second clips at up to 1080p from reference images, videos and audio, cited in the prompt as @Image1, @Video1 and so on, with native audio.",
         "name": "MiniMax H3 Max R2V",
@@ -21283,8 +21337,7 @@
         "model_sets": [
           "high_resolution",
           "audio",
-          "cinematic",
-          "fast"
+          "cinematic"
         ],
         "description": "PixVerse v5.6 is PixVerse's video model. This text-to-video variant generates 5- or 8-second clips at up to 1080p, with optional audio.",
         "name": "PixVerse v5.6",
@@ -21384,6 +21437,175 @@
       "type": "video",
       "pricing": {
         "base_price_usd": 1.9
+      }
+    },
+    {
+      "created": 1797292800,
+      "id": "pixverse-v7-text-to-video",
+      "model_spec": {
+        "privacy": "anonymized",
+        "constraints": {
+          "model_type": "text-to-video",
+          "aspect_ratios": [
+            "16:9",
+            "4:3",
+            "3:2",
+            "21:9",
+            "1:1",
+            "9:16",
+            "3:4",
+            "2:3"
+          ],
+          "resolutions": [
+            "480p",
+            "720p",
+            "1080p",
+            "2k"
+          ],
+          "durations": [
+            "3s",
+            "5s",
+            "8s",
+            "10s",
+            "15s",
+            "20s",
+            "30s",
+            "45s",
+            "60s"
+          ],
+          "audio": true,
+          "audio_configurable": true,
+          "audio_input": false,
+          "per_reference_audio": false,
+          "video_input": false,
+          "prompt_character_limit": 20000
+        },
+        "model_sets": [
+          "audio",
+          "high_resolution",
+          "long_duration",
+          "cinematic"
+        ],
+        "description": "Generate a 3- to 60-second video from text at up to 2K resolution with optional audio.",
+        "name": "PixVerse V7",
+        "offline": false,
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "video",
+      "pricing": {
+        "base_price_usd": 1
+      }
+    },
+    {
+      "created": 1797292800,
+      "id": "pixverse-v7-image-to-video",
+      "model_spec": {
+        "privacy": "anonymized",
+        "constraints": {
+          "model_type": "image-to-video",
+          "aspect_ratios": [],
+          "resolutions": [
+            "480p",
+            "720p",
+            "1080p",
+            "2k"
+          ],
+          "durations": [
+            "3s",
+            "5s",
+            "8s",
+            "10s",
+            "15s",
+            "20s",
+            "30s",
+            "45s",
+            "60s"
+          ],
+          "audio": true,
+          "audio_configurable": true,
+          "audio_input": false,
+          "per_reference_audio": false,
+          "video_input": false,
+          "prompt_character_limit": 20000
+        },
+        "model_sets": [
+          "audio",
+          "high_resolution",
+          "long_duration",
+          "cinematic"
+        ],
+        "description": "Animate a still image for 3 to 60 seconds at up to 2K resolution, with an optional prompt and audio.",
+        "name": "PixVerse V7",
+        "offline": false,
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "video",
+      "pricing": {
+        "base_price_usd": 1
+      }
+    },
+    {
+      "created": 1797292800,
+      "id": "pixverse-v7-reference-to-video",
+      "model_spec": {
+        "privacy": "anonymized",
+        "constraints": {
+          "model_type": "image-to-video",
+          "aspect_ratios": [
+            "auto",
+            "16:9",
+            "4:3",
+            "3:2",
+            "21:9",
+            "1:1",
+            "9:16",
+            "3:4",
+            "2:3"
+          ],
+          "resolutions": [
+            "480p",
+            "720p",
+            "1080p",
+            "2k"
+          ],
+          "durations": [
+            "3s",
+            "5s",
+            "8s",
+            "10s",
+            "15s",
+            "20s",
+            "30s",
+            "45s",
+            "60s"
+          ],
+          "audio": true,
+          "audio_configurable": true,
+          "audio_input": false,
+          "per_reference_audio": false,
+          "video_input": false,
+          "prompt_character_limit": 20000
+        },
+        "model_sets": [
+          "audio",
+          "high_resolution",
+          "long_duration",
+          "cinematic"
+        ],
+        "description": "Generate a video from a prompt and at least one image or video reference. Add optional audio references to guide the sound.",
+        "name": "PixVerse V7",
+        "offline": false,
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "video",
+      "pricing": {
+        "base_price_usd": 1
       }
     },
     {
