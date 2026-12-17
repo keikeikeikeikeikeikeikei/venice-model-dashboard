@@ -812,7 +812,7 @@
     <div class="container">
         <header>
             <h1>Venice Model Pricing</h1>
-            <div class="meta">Generated from Live API Data (2026-12-17 21:19)</div>
+            <div class="meta">Generated from Live API Data (2026-12-18 04:47)</div>
         </header>
 
         <div class="controls">
@@ -11518,6 +11518,76 @@
         "supportsStyleReferences": false,
         "description": "Muse Image is Meta's image model, known for faithful instruction following, accurate text and fine detail. It pairs with Muse Image Edit, which changes only what you ask and can compose from several reference images.",
         "name": "Muse Image",
+        "offline": false,
+        "privacy": "anonymized",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "image"
+    },
+    {
+      "created": 1797465600,
+      "id": "muse-image-2",
+      "model_spec": {
+        "pricing": {
+          "resolutions": {
+            "1K": {
+              "usd": 0.02,
+              "diem": 0.02
+            },
+            "2K": {
+              "usd": 0.02,
+              "diem": 0.02
+            }
+          },
+          "upscale": {
+            "2x": {
+              "usd": 0.02,
+              "diem": 0.02
+            },
+            "4x": {
+              "usd": 0.08,
+              "diem": 0.08
+            }
+          }
+        },
+        "constraints": {
+          "promptCharacterLimit": 10000,
+          "defaultResolution": "1K",
+          "resolutions": [
+            "1K",
+            "2K"
+          ],
+          "aspectRatios": [
+            "1:1",
+            "5:4",
+            "4:3",
+            "3:2",
+            "16:9",
+            "21:9",
+            "4:5",
+            "3:4",
+            "2:3",
+            "9:16",
+            "9:21",
+            "2:1",
+            "1:2",
+            "4:1",
+            "1:4"
+          ],
+          "defaultAspectRatio": "1:1",
+          "steps": {
+            "default": 0,
+            "max": 0
+          },
+          "widthHeightDivisor": 1
+        },
+        "supportsWebSearch": false,
+        "supportsOptimizePromptThinking": false,
+        "supportsStyleReferences": false,
+        "description": "Generate photos, illustrations, diagrams and posters with text in formats ranging from tall banners to wide panoramas.",
+        "name": "Muse Image 2",
         "offline": false,
         "privacy": "anonymized",
         "traits": []
@@ -27782,6 +27852,66 @@
         "supportsOptimizePromptThinking": false,
         "description": "Muse Image Edit is Meta's Muse Image in editing mode. It changes only what you ask and can compose from up to 10 reference images.",
         "name": "Muse Image",
+        "offline": false,
+        "privacy": "anonymized",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "inpaint"
+    },
+    {
+      "created": 1797465600,
+      "id": "muse-image-2-edit",
+      "model_spec": {
+        "pricing": {
+          "inpaint": {
+            "usd": 0.02,
+            "diem": 0.02
+          },
+          "resolutions": {
+            "1K": {
+              "usd": 0.02,
+              "diem": 0.02
+            },
+            "2K": {
+              "usd": 0.02,
+              "diem": 0.02
+            }
+          }
+        },
+        "constraints": {
+          "aspectRatios": [
+            "auto",
+            "1:1",
+            "5:4",
+            "4:3",
+            "3:2",
+            "16:9",
+            "21:9",
+            "4:5",
+            "3:4",
+            "2:3",
+            "9:16",
+            "9:21",
+            "2:1",
+            "1:2",
+            "4:1",
+            "1:4"
+          ],
+          "promptCharacterLimit": 10000,
+          "combineImages": true,
+          "maxInputImages": 10,
+          "singleImageAspectRatio": true,
+          "defaultResolution": "1K",
+          "resolutions": [
+            "1K",
+            "2K"
+          ]
+        },
+        "supportsOptimizePromptThinking": false,
+        "description": "Change the subject, setting or lighting of an image with text instructions, or combine elements from up to 10 reference images.",
+        "name": "Muse Image 2",
         "offline": false,
         "privacy": "anonymized",
         "traits": []
