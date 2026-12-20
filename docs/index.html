@@ -812,7 +812,7 @@
     <div class="container">
         <header>
             <h1>Venice Model Pricing</h1>
-            <div class="meta">Generated from Live API Data (2026-12-20 07:38)</div>
+            <div class="meta">Generated from Live API Data (2026-12-20 21:17)</div>
         </header>
 
         <div class="controls">
@@ -843,7 +843,7 @@
                             <select id="minContext" onchange="renderTable()">
                                 <option value="0">Any</option>
                                 <option value="128000">125k+</option>
-                                <option value="256000">250k+</option>
+                                <option value="262144">256k+</option>
                                 <option value="1000448">977k+</option>
                                 <option value="1048576">1M+</option>
                                 <option value="1049600">1.0M+</option>
@@ -3409,6 +3409,118 @@
         "modelSource": "https://x.ai/api",
         "offline": false,
         "privacy": "private",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "text"
+    },
+    {
+      "context_length": 1000000,
+      "created": 1797724800,
+      "id": "mistral-5-flash",
+      "model_spec": {
+        "pricing": {
+          "input": {
+            "usd": 0.084,
+            "diem": 0.084
+          },
+          "cache_input": {
+            "usd": 0.01,
+            "diem": 0.01
+          },
+          "output": {
+            "usd": 0.24,
+            "diem": 0.24
+          }
+        },
+        "availableContextTokens": 1000000,
+        "maxCompletionTokens": 256000,
+        "capabilities": {
+          "optimizedForCode": false,
+          "quantization": "not-available",
+          "supportsAudioInput": false,
+          "supportsFunctionCalling": true,
+          "supportsLogProbs": false,
+          "supportsMultipleImages": true,
+          "maxImages": 10,
+          "supportsReasoning": true,
+          "supportsReasoningEffort": true,
+          "reasoningEffortOptions": [
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultReasoningEffort": "high",
+          "supportsResponseSchema": true,
+          "supportsTeeAttestation": false,
+          "supportsE2EE": false,
+          "supportsVideoInput": false,
+          "supportsVision": true,
+          "supportsWebSearch": true,
+          "supportsXSearch": false
+        },
+        "description": "Mistral 5 Flash handles coding, complex analysis, and multi-step tasks with tools. It can reason over text and images in a 1M-token context window.",
+        "name": "Mistral 5 Flash",
+        "modelSource": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "offline": false,
+        "privacy": "anonymized",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "text"
+    },
+    {
+      "context_length": 1000000,
+      "created": 1797724800,
+      "id": "mistral-5-nano",
+      "model_spec": {
+        "pricing": {
+          "input": {
+            "usd": 0.042,
+            "diem": 0.042
+          },
+          "cache_input": {
+            "usd": 0.005,
+            "diem": 0.005
+          },
+          "output": {
+            "usd": 0.12,
+            "diem": 0.12
+          }
+        },
+        "availableContextTokens": 1000000,
+        "maxCompletionTokens": 256000,
+        "capabilities": {
+          "optimizedForCode": false,
+          "quantization": "not-available",
+          "supportsAudioInput": false,
+          "supportsFunctionCalling": true,
+          "supportsLogProbs": false,
+          "supportsMultipleImages": true,
+          "maxImages": 10,
+          "supportsReasoning": true,
+          "supportsReasoningEffort": true,
+          "reasoningEffortOptions": [
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultReasoningEffort": "high",
+          "supportsResponseSchema": true,
+          "supportsTeeAttestation": false,
+          "supportsE2EE": false,
+          "supportsVideoInput": false,
+          "supportsVision": true,
+          "supportsWebSearch": true,
+          "supportsXSearch": false
+        },
+        "description": "Mistral 5 Nano is a fast, lightweight reasoning model for everyday tasks, image analysis, and tool use. Its 1M-token context window accommodates long conversations.",
+        "name": "Mistral 5 Nano",
+        "modelSource": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "offline": false,
+        "privacy": "anonymized",
         "traits": []
       },
       "object": "model",
@@ -6572,6 +6684,63 @@
         "description": "Muse Spark Open is an open-weight reasoning model from Meta for coding and agentic workflows. It supports tool calling and native image understanding in a single checkpoint, using a sparse Mixture-of-Experts architecture with 816B total / 42B active parameters and a 1M-token context window.",
         "name": "Muse Spark Open",
         "modelSource": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
+        "offline": false,
+        "privacy": "private",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "text"
+    },
+    {
+      "context_length": 1048576,
+      "created": 1797724800,
+      "id": "muse-glimmer-1-5",
+      "model_spec": {
+        "pricing": {
+          "input": {
+            "usd": 0.3,
+            "diem": 0.3
+          },
+          "cache_input": {
+            "usd": 0.04,
+            "diem": 0.04
+          },
+          "output": {
+            "usd": 1.2,
+            "diem": 1.2
+          }
+        },
+        "availableContextTokens": 1048576,
+        "maxCompletionTokens": 65536,
+        "capabilities": {
+          "optimizedForCode": true,
+          "quantization": "fp4",
+          "supportsAudioInput": false,
+          "supportsFunctionCalling": true,
+          "supportsLogProbs": false,
+          "supportsMultipleImages": true,
+          "maxImages": 10,
+          "supportsReasoning": true,
+          "supportsReasoningEffort": true,
+          "reasoningEffortOptions": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "defaultReasoningEffort": "high",
+          "supportsResponseSchema": true,
+          "supportsTeeAttestation": false,
+          "supportsE2EE": false,
+          "supportsVideoInput": true,
+          "supportsVision": true,
+          "supportsWebSearch": true,
+          "supportsXSearch": false
+        },
+        "description": "Muse Glimmer 1.5 is a dense, open-weight 30B model from Meta for coding and agentic workflows. It reads text, images, and video in a 1M-token context window and supports tool calling, structured outputs, and adjustable reasoning effort.",
+        "name": "Muse Glimmer 1.5",
+        "modelSource": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
         "offline": false,
         "privacy": "private",
         "traits": []
