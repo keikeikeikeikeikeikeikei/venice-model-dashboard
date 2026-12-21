@@ -714,16 +714,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.07,
-            "diem": 0.07
-          },
-          "cache_input": {
             "usd": 0.035,
             "diem": 0.035
           },
+          "cache_input": {
+            "usd": 0.0175,
+            "diem": 0.0175
+          },
           "output": {
-            "usd": 0.4,
-            "diem": 0.4
+            "usd": 0.2,
+            "diem": 0.2
           }
         },
         "availableContextTokens": 200000,
@@ -881,12 +881,12 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.2,
-            "diem": 0.2
+            "usd": 0.1,
+            "diem": 0.1
           },
           "output": {
-            "usd": 0.9,
-            "diem": 0.9
+            "usd": 0.45,
+            "diem": 0.45
           }
         },
         "model_sets": [
@@ -933,12 +933,12 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.5,
-            "diem": 0.5
+            "usd": 0.25,
+            "diem": 0.25
           },
           "output": {
-            "usd": 2,
-            "diem": 2
+            "usd": 1,
+            "diem": 1
           }
         },
         "availableContextTokens": 128000,
@@ -1200,12 +1200,12 @@
         "betaModel": true,
         "pricing": {
           "input": {
-            "usd": 0.45,
-            "diem": 0.45
+            "usd": 0.225,
+            "diem": 0.225
           },
           "output": {
-            "usd": 3.2,
-            "diem": 3.2
+            "usd": 1.6,
+            "diem": 1.6
           }
         },
         "availableContextTokens": 262144,
@@ -1444,38 +1444,38 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.625,
-            "diem": 0.625
+            "usd": 0.3125,
+            "diem": 0.3125
           },
           "cache_input": {
-            "usd": 0.0625,
-            "diem": 0.0625
+            "usd": 0.03125,
+            "diem": 0.03125
           },
           "cache_write": {
-            "usd": 0.78,
-            "diem": 0.78
+            "usd": 0.39,
+            "diem": 0.39
           },
           "output": {
-            "usd": 3.75,
-            "diem": 3.75
+            "usd": 1.875,
+            "diem": 1.875
           },
           "extended": {
             "context_token_threshold": 256000,
             "input": {
-              "usd": 2.5,
-              "diem": 2.5
+              "usd": 1.25,
+              "diem": 1.25
             },
             "output": {
-              "usd": 7.5,
-              "diem": 7.5
+              "usd": 3.75,
+              "diem": 3.75
             },
             "cache_input": {
-              "usd": 0.0625,
-              "diem": 0.0625
+              "usd": 0.03125,
+              "diem": 0.03125
             },
             "cache_write": {
-              "usd": 0.78,
-              "diem": 0.78
+              "usd": 0.39,
+              "diem": 0.39
             }
           }
         },
@@ -3348,6 +3348,72 @@
     },
     {
       "context_length": 1000000,
+      "created": 1797638400,
+      "id": "claude-opus-5-6",
+      "model_spec": {
+        "pricing": {
+          "input": {
+            "usd": 4,
+            "diem": 4
+          },
+          "cache_input": {
+            "usd": 0.2,
+            "diem": 0.2
+          },
+          "cache_write": {
+            "usd": 5,
+            "diem": 5
+          },
+          "cache_write_1h": {
+            "usd": 8,
+            "diem": 8
+          },
+          "output": {
+            "usd": 20,
+            "diem": 20
+          }
+        },
+        "availableContextTokens": 1000000,
+        "maxCompletionTokens": 128000,
+        "capabilities": {
+          "optimizedForCode": true,
+          "quantization": "not-available",
+          "supportsAudioInput": false,
+          "supportsFunctionCalling": true,
+          "supportsLogProbs": false,
+          "supportsMultipleImages": true,
+          "maxImages": 10,
+          "supportsReasoning": true,
+          "supportsReasoningEffort": true,
+          "reasoningEffortOptions": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultReasoningEffort": "medium",
+          "supportsResponseSchema": true,
+          "supportsTeeAttestation": false,
+          "supportsE2EE": false,
+          "supportsVideoInput": false,
+          "supportsVision": true,
+          "supportsWebSearch": true,
+          "supportsXSearch": false
+        },
+        "description": "Claude Opus 5.6 features a 1M token context window, 128K max output tokens, adaptive thinking, and multimodal capabilities.",
+        "name": "Claude Opus 5.6",
+        "modelSource": "",
+        "offline": false,
+        "privacy": "anonymized",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "text"
+    },
+    {
+      "context_length": 1000000,
       "created": 1779926400,
       "id": "claude-opus-4-8",
       "model_spec": {
@@ -3741,6 +3807,72 @@
     },
     {
       "context_length": 1000000,
+      "created": 1797638400,
+      "id": "claude-sonnet-5-6",
+      "model_spec": {
+        "pricing": {
+          "input": {
+            "usd": 2,
+            "diem": 2
+          },
+          "cache_input": {
+            "usd": 0.1,
+            "diem": 0.1
+          },
+          "cache_write": {
+            "usd": 2.5,
+            "diem": 2.5
+          },
+          "cache_write_1h": {
+            "usd": 4,
+            "diem": 4
+          },
+          "output": {
+            "usd": 10,
+            "diem": 10
+          }
+        },
+        "availableContextTokens": 1000000,
+        "maxCompletionTokens": 128000,
+        "capabilities": {
+          "optimizedForCode": true,
+          "quantization": "not-available",
+          "supportsAudioInput": false,
+          "supportsFunctionCalling": true,
+          "supportsLogProbs": false,
+          "supportsMultipleImages": true,
+          "maxImages": 10,
+          "supportsReasoning": true,
+          "supportsReasoningEffort": true,
+          "reasoningEffortOptions": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultReasoningEffort": "medium",
+          "supportsResponseSchema": true,
+          "supportsTeeAttestation": false,
+          "supportsE2EE": false,
+          "supportsVideoInput": false,
+          "supportsVision": true,
+          "supportsWebSearch": true,
+          "supportsXSearch": false
+        },
+        "description": "Claude Sonnet 5.6 features a 1M token context window, 128K max output tokens, adaptive thinking, and vision understanding.",
+        "name": "Claude Sonnet 5.6",
+        "modelSource": "",
+        "offline": false,
+        "privacy": "anonymized",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "text"
+    },
+    {
+      "context_length": 1000000,
       "created": 1791331200,
       "id": "claude-haiku-5-5",
       "model_spec": {
@@ -3953,16 +4085,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 2,
-            "diem": 2
+            "usd": 1,
+            "diem": 1
           },
           "cache_input": {
-            "usd": 0.2,
-            "diem": 0.2
+            "usd": 0.1,
+            "diem": 0.1
           },
           "output": {
-            "usd": 10,
-            "diem": 10
+            "usd": 5,
+            "diem": 5
           }
         },
         "availableContextTokens": 1000000,
@@ -4791,16 +4923,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.33,
-            "diem": 0.33
+            "usd": 0.165,
+            "diem": 0.165
           },
           "cache_input": {
-            "usd": 0.00825,
-            "diem": 0.00825
+            "usd": 0.004125,
+            "diem": 0.004125
           },
           "output": {
-            "usd": 1.32,
-            "diem": 1.32
+            "usd": 0.66,
+            "diem": 0.66
           }
         },
         "availableContextTokens": 1000000,
@@ -4849,16 +4981,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.33,
-            "diem": 0.33
+            "usd": 0.165,
+            "diem": 0.165
           },
           "cache_input": {
-            "usd": 0.00825,
-            "diem": 0.00825
+            "usd": 0.004125,
+            "diem": 0.004125
           },
           "output": {
-            "usd": 1.32,
-            "diem": 1.32
+            "usd": 0.66,
+            "diem": 0.66
           }
         },
         "availableContextTokens": 1000000,
@@ -4911,16 +5043,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.165,
-            "diem": 0.165
+            "usd": 0.0825,
+            "diem": 0.0825
           },
           "cache_input": {
-            "usd": 0.033,
-            "diem": 0.033
+            "usd": 0.0165,
+            "diem": 0.0165
           },
           "output": {
-            "usd": 0.55,
-            "diem": 0.55
+            "usd": 0.275,
+            "diem": 0.275
           }
         },
         "availableContextTokens": 1048576,
@@ -5251,16 +5383,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 3.75,
-            "diem": 3.75
+            "usd": 1.875,
+            "diem": 1.875
           },
           "cache_input": {
-            "usd": 0.9375,
-            "diem": 0.9375
+            "usd": 0.46875,
+            "diem": 0.46875
           },
           "output": {
-            "usd": 7.5,
-            "diem": 7.5
+            "usd": 3.75,
+            "diem": 3.75
           }
         },
         "availableContextTokens": 128000,
@@ -5301,16 +5433,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.875,
-            "diem": 0.875
+            "usd": 0.4375,
+            "diem": 0.4375
           },
           "cache_input": {
-            "usd": 0.225,
-            "diem": 0.225
+            "usd": 0.1125,
+            "diem": 0.1125
           },
           "output": {
-            "usd": 1.75,
-            "diem": 1.75
+            "usd": 0.875,
+            "diem": 0.875
           }
         },
         "availableContextTokens": 128000,
@@ -5351,16 +5483,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 3.75,
-            "diem": 3.75
+            "usd": 1.875,
+            "diem": 1.875
           },
           "cache_input": {
-            "usd": 0.9375,
-            "diem": 0.9375
+            "usd": 0.46875,
+            "diem": 0.46875
           },
           "output": {
-            "usd": 7.5,
-            "diem": 7.5
+            "usd": 3.75,
+            "diem": 3.75
           }
         },
         "availableContextTokens": 262144,
@@ -5401,16 +5533,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.875,
-            "diem": 0.875
+            "usd": 0.4375,
+            "diem": 0.4375
           },
           "cache_input": {
-            "usd": 0.225,
-            "diem": 0.225
+            "usd": 0.1125,
+            "diem": 0.1125
           },
           "output": {
-            "usd": 1.75,
-            "diem": 1.75
+            "usd": 0.875,
+            "diem": 0.875
           }
         },
         "availableContextTokens": 262144,
@@ -5451,16 +5583,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 3,
-            "diem": 3
+            "usd": 1.5,
+            "diem": 1.5
           },
           "cache_input": {
-            "usd": 0.3,
-            "diem": 0.3
+            "usd": 0.15,
+            "diem": 0.15
           },
           "output": {
-            "usd": 5,
-            "diem": 5
+            "usd": 2.5,
+            "diem": 2.5
           }
         },
         "availableContextTokens": 1000000,
@@ -5501,16 +5633,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 1.25,
-            "diem": 1.25
+            "usd": 0.625,
+            "diem": 0.625
           },
           "cache_input": {
-            "usd": 0.125,
-            "diem": 0.125
+            "usd": 0.0625,
+            "diem": 0.0625
           },
           "output": {
-            "usd": 2.5,
-            "diem": 2.5
+            "usd": 1.25,
+            "diem": 1.25
           }
         },
         "availableContextTokens": 1000000,
@@ -5552,16 +5684,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 1.25,
-            "diem": 1.25
+            "usd": 0.625,
+            "diem": 0.625
           },
           "cache_input": {
-            "usd": 0.125,
-            "diem": 0.125
+            "usd": 0.0625,
+            "diem": 0.0625
           },
           "output": {
-            "usd": 2.5,
-            "diem": 2.5
+            "usd": 1.25,
+            "diem": 1.25
           }
         },
         "availableContextTokens": 1000000,
@@ -8272,12 +8404,12 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.19,
-            "diem": 0.19
+            "usd": 0.095,
+            "diem": 0.095
           },
           "output": {
-            "usd": 0.88,
-            "diem": 0.88
+            "usd": 0.44,
+            "diem": 0.44
           }
         },
         "availableContextTokens": 64000,
@@ -8617,16 +8749,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.375,
-            "diem": 0.375
+            "usd": 0.1875,
+            "diem": 0.1875
           },
           "cache_input": {
-            "usd": 0.0075,
-            "diem": 0.0075
+            "usd": 0.00375,
+            "diem": 0.00375
           },
           "output": {
-            "usd": 1.5,
-            "diem": 1.5
+            "usd": 0.75,
+            "diem": 0.75
           }
         },
         "availableContextTokens": 1000000,
