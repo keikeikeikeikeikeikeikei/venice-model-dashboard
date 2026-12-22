@@ -812,7 +812,7 @@
     <div class="container">
         <header>
             <h1>Venice Model Pricing</h1>
-            <div class="meta">Generated from Live API Data (2026-12-22 11:50)</div>
+            <div class="meta">Generated from Live API Data (2026-12-23 02:29)</div>
         </header>
 
         <div class="controls">
@@ -5915,6 +5915,64 @@
           "default",
           "function_calling_default"
         ],
+        "uncensored": true
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "text"
+    },
+    {
+      "context_length": 1000000,
+      "created": 1797379200,
+      "id": "deepseek-v4-1-flash-1214-unrestricted",
+      "model_spec": {
+        "pricing": {
+          "input": {
+            "usd": 0.075,
+            "diem": 0.075
+          },
+          "cache_input": {
+            "usd": 0.00375,
+            "diem": 0.00375
+          },
+          "output": {
+            "usd": 0.3,
+            "diem": 0.3
+          }
+        },
+        "availableContextTokens": 1000000,
+        "maxCompletionTokens": 131072,
+        "capabilities": {
+          "optimizedForCode": true,
+          "quantization": "fp8",
+          "supportsAudioInput": false,
+          "supportsFunctionCalling": true,
+          "supportsLogProbs": false,
+          "supportsMultipleImages": true,
+          "maxImages": 10,
+          "supportsReasoning": true,
+          "supportsReasoningEffort": true,
+          "reasoningEffortOptions": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultReasoningEffort": "high",
+          "supportsResponseSchema": true,
+          "supportsTeeAttestation": false,
+          "supportsE2EE": false,
+          "supportsVideoInput": false,
+          "supportsVision": true,
+          "supportsWebSearch": true,
+          "supportsXSearch": false
+        },
+        "description": "DeepSeek V4.1 Flash 1214 Unrestricted works with text and images in a 1M-token context window. It supports adjustable reasoning and function calling.",
+        "name": "DeepSeek V4.1 Flash 1214 Unrestricted",
+        "modelSource": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED",
+        "offline": false,
+        "privacy": "private",
+        "traits": [],
         "uncensored": true
       },
       "object": "model",
@@ -17745,6 +17803,13 @@
           "long_duration",
           "open_source"
         ],
+        "deprecation": {
+          "autoRemap": false,
+          "date": "2026-12-31T00:00:00.000Z",
+          "removesAt": "2026-12-31T00:00:00.000Z",
+          "replacementModelId": "wan-3-0-prime-text-to-video",
+          "startsAt": "2026-12-22T00:00:00.000Z"
+        },
         "description": "Wan 2.6 is Alibaba's video model with audio support. This text-to-video variant generates 5-, 10- or 15-second clips at up to 1080p, with optional audio, and can follow an audio track you provide.",
         "name": "Wan 2.6",
         "offline": false,
@@ -17833,6 +17898,13 @@
           "audio",
           "open_source"
         ],
+        "deprecation": {
+          "autoRemap": false,
+          "date": "2026-12-31T00:00:00.000Z",
+          "removesAt": "2026-12-31T00:00:00.000Z",
+          "replacementModelId": "wan-3-0-prime-text-to-video",
+          "startsAt": "2026-12-22T00:00:00.000Z"
+        },
         "description": "Wan 2.5 Preview is a preview release of Alibaba's Wan 2.5, served unrestricted. This text-to-video variant generates 5- or 10-second clips at up to 1080p with native audio.",
         "name": "Wan 2.5 Preview",
         "offline": false,
