@@ -812,7 +812,7 @@
     <div class="container">
         <header>
             <h1>Venice Model Pricing</h1>
-            <div class="meta">Generated from Live API Data (2026-12-23 14:54)</div>
+            <div class="meta">Generated from Live API Data (2026-12-24 08:57)</div>
         </header>
 
         <div class="controls">
@@ -6598,6 +6598,57 @@
       "type": "text"
     },
     {
+      "context_length": 1000000,
+      "created": 1797984000,
+      "id": "arlen-1",
+      "model_spec": {
+        "pricing": {
+          "input": {
+            "usd": 1.875,
+            "diem": 1.875
+          },
+          "cache_input": {
+            "usd": 0.1875,
+            "diem": 0.1875
+          },
+          "output": {
+            "usd": 6.25,
+            "diem": 6.25
+          }
+        },
+        "availableContextTokens": 1000000,
+        "maxCompletionTokens": 131072,
+        "capabilities": {
+          "optimizedForCode": true,
+          "quantization": "fp4",
+          "supportsAudioInput": false,
+          "supportsFunctionCalling": true,
+          "supportsLogProbs": false,
+          "supportsMultipleImages": true,
+          "maxImages": 10,
+          "supportsReasoning": true,
+          "supportsReasoningEffort": false,
+          "supportsResponseSchema": true,
+          "supportsTeeAttestation": false,
+          "supportsE2EE": false,
+          "supportsVideoInput": false,
+          "supportsVision": true,
+          "supportsWebSearch": true,
+          "supportsXSearch": false
+        },
+        "description": "Arlen is an unrestricted multimodal reasoning model based on Kimi K3.1 Pro, with a 1M-token context window. It is built for long-horizon coding, agentic workflows, financial research, and 3D modeling through CAD code, with no content-filtering guardrails.",
+        "name": "Arlen",
+        "modelSource": "https://docs.abliteration.ai/models",
+        "offline": false,
+        "privacy": "private",
+        "traits": [],
+        "uncensored": true
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "text"
+    },
+    {
       "context_length": 128000,
       "created": 1727966436,
       "id": "llama-3.2-3b",
@@ -9759,7 +9810,8 @@
           "supportsAudioInput": false,
           "supportsFunctionCalling": true,
           "supportsLogProbs": false,
-          "supportsMultipleImages": false,
+          "supportsMultipleImages": true,
+          "maxImages": 10,
           "supportsReasoning": true,
           "supportsReasoningEffort": true,
           "reasoningEffortOptions": [
@@ -9772,7 +9824,7 @@
           "supportsTeeAttestation": false,
           "supportsE2EE": false,
           "supportsVideoInput": false,
-          "supportsVision": false,
+          "supportsVision": true,
           "supportsWebSearch": true,
           "supportsXSearch": false
         },
