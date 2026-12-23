@@ -4716,78 +4716,9 @@
           "supportsWebSearch": true,
           "supportsXSearch": false
         },
-        "deprecation": {
-          "autoRemap": true,
-          "date": "2026-12-23T00:00:00.000Z",
-          "removesAt": "2026-12-23T00:00:00.000Z",
-          "replacementModelId": "deepseek-v4-1-flash-1214"
-        },
         "description": "DeepSeek V4 Flash 0731 follows the 0423 release of DeepSeek V4 Flash, an efficiency-optimized 284B-parameter Mixture-of-Experts model with 13B active parameters and a 1M-token context window. Tuned for fast inference and high-throughput workloads while maintaining strong reasoning and coding performance.",
         "name": "DeepSeek V4 Flash 0731",
         "modelSource": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
-        "offline": false,
-        "privacy": "private",
-        "traits": []
-      },
-      "object": "model",
-      "owned_by": "venice.ai",
-      "type": "text"
-    },
-    {
-      "context_length": 1000000,
-      "created": 1788998400,
-      "id": "deepseek-v4-1-flash",
-      "model_spec": {
-        "pricing": {
-          "input": {
-            "usd": 0.3,
-            "diem": 0.3
-          },
-          "cache_input": {
-            "usd": 0.0075,
-            "diem": 0.0075
-          },
-          "output": {
-            "usd": 1.2,
-            "diem": 1.2
-          }
-        },
-        "availableContextTokens": 1000000,
-        "maxCompletionTokens": 262144,
-        "capabilities": {
-          "optimizedForCode": true,
-          "quantization": "fp8",
-          "supportsAudioInput": false,
-          "supportsFunctionCalling": true,
-          "supportsLogProbs": false,
-          "supportsMultipleImages": true,
-          "maxImages": 10,
-          "supportsReasoning": true,
-          "supportsReasoningEffort": true,
-          "reasoningEffortOptions": [
-            "none",
-            "low",
-            "high",
-            "max"
-          ],
-          "defaultReasoningEffort": "high",
-          "supportsResponseSchema": true,
-          "supportsTeeAttestation": false,
-          "supportsE2EE": false,
-          "supportsVideoInput": false,
-          "supportsVision": true,
-          "supportsWebSearch": true,
-          "supportsXSearch": false
-        },
-        "deprecation": {
-          "autoRemap": true,
-          "date": "2026-12-23T00:00:00.000Z",
-          "removesAt": "2026-12-23T00:00:00.000Z",
-          "replacementModelId": "deepseek-v4-1-flash-1214"
-        },
-        "description": "DeepSeek V4.1 Flash is a multimodal Mixture-of-Experts model with 552B backbone parameters (8B active on input, 16B on output) and a 1M-token context window. It natively processes images and text, with strong reasoning, coding, and agentic performance.",
-        "name": "DeepSeek V4.1 Flash",
-        "modelSource": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
         "offline": false,
         "privacy": "private",
         "traits": []
@@ -5417,11 +5348,6 @@
           "supportsVision": false,
           "supportsWebSearch": true,
           "supportsXSearch": false
-        },
-        "deprecation": {
-          "autoRemap": false,
-          "date": "2026-12-28T00:00:00.000Z",
-          "removesAt": "2026-12-28T00:00:00.000Z"
         },
         "description": "DeepSeek V4 Flash 0731 follows the 0423 release of DeepSeek V4 Flash, an efficiency-optimized 284B-parameter Mixture-of-Experts model with 13B active parameters and a 1M-token context window. Tuned for fast inference and high-throughput workloads while maintaining strong reasoning and coding performance.",
         "name": "DeepSeek V4 Flash 0731 Fast",
@@ -8394,68 +8320,6 @@
       "type": "text"
     },
     {
-      "context_length": 256000,
-      "created": 1780531200,
-      "id": "nvidia-nemotron-3-ultra-550b-a55b",
-      "model_spec": {
-        "pricing": {
-          "input": {
-            "usd": 0.5,
-            "diem": 0.5
-          },
-          "cache_input": {
-            "usd": 0.1,
-            "diem": 0.1
-          },
-          "output": {
-            "usd": 2.2,
-            "diem": 2.2
-          }
-        },
-        "availableContextTokens": 256000,
-        "maxCompletionTokens": 32768,
-        "capabilities": {
-          "optimizedForCode": false,
-          "quantization": "fp8",
-          "supportsAudioInput": false,
-          "supportsFunctionCalling": true,
-          "supportsLogProbs": false,
-          "supportsMultipleImages": false,
-          "supportsReasoning": true,
-          "supportsReasoningEffort": true,
-          "reasoningEffortOptions": [
-            "none",
-            "low",
-            "medium",
-            "high"
-          ],
-          "defaultReasoningEffort": "low",
-          "supportsResponseSchema": true,
-          "supportsTeeAttestation": false,
-          "supportsE2EE": false,
-          "supportsVideoInput": false,
-          "supportsVision": false,
-          "supportsWebSearch": true,
-          "supportsXSearch": false
-        },
-        "deprecation": {
-          "autoRemap": true,
-          "date": "2026-12-23T00:00:00.000Z",
-          "removesAt": "2026-12-23T00:00:00.000Z",
-          "replacementModelId": "nvidia-nemotron-3-5-super-vl-120b-a12b"
-        },
-        "description": "NVIDIA Nemotron 3 Ultra is built for frontier reasoning, orchestration, coding agents, deep research, and complex enterprise workflows. It delivers up to 5x faster inference and up to 30% lower cost for agentic workloads.",
-        "name": "NVIDIA Nemotron 3 Ultra",
-        "modelSource": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
-        "offline": false,
-        "privacy": "private",
-        "traits": []
-      },
-      "object": "model",
-      "owned_by": "venice.ai",
-      "type": "text"
-    },
-    {
       "context_length": 64000,
       "created": 1779580800,
       "id": "e2ee-gemma-4-26b-a4b-uncensored-p",
@@ -8484,6 +8348,9 @@
           "supportsResponseSchema": false,
           "supportsTeeAttestation": true,
           "supportsE2EE": true,
+          "e2eeProtocols": [
+            "v1"
+          ],
           "supportsVideoInput": false,
           "supportsVision": false,
           "supportsWebSearch": true,
@@ -8541,6 +8408,9 @@
           "supportsResponseSchema": false,
           "supportsTeeAttestation": true,
           "supportsE2EE": true,
+          "e2eeProtocols": [
+            "v1"
+          ],
           "supportsVideoInput": false,
           "supportsVision": false,
           "supportsWebSearch": true,
@@ -8596,6 +8466,9 @@
           "supportsResponseSchema": true,
           "supportsTeeAttestation": true,
           "supportsE2EE": true,
+          "e2eeProtocols": [
+            "v1"
+          ],
           "supportsVideoInput": false,
           "supportsVision": true,
           "supportsWebSearch": true,
@@ -8641,6 +8514,9 @@
           "supportsResponseSchema": false,
           "supportsTeeAttestation": true,
           "supportsE2EE": true,
+          "e2eeProtocols": [
+            "v1"
+          ],
           "supportsVideoInput": false,
           "supportsVision": false,
           "supportsWebSearch": true,
@@ -8686,6 +8562,9 @@
           "supportsResponseSchema": false,
           "supportsTeeAttestation": true,
           "supportsE2EE": true,
+          "e2eeProtocols": [
+            "v1"
+          ],
           "supportsVideoInput": false,
           "supportsVision": true,
           "supportsWebSearch": true,
@@ -8735,6 +8614,10 @@
           "supportsResponseSchema": false,
           "supportsTeeAttestation": true,
           "supportsE2EE": true,
+          "e2eeProtocols": [
+            "near-v4",
+            "v1"
+          ],
           "supportsVideoInput": false,
           "supportsVision": false,
           "supportsWebSearch": true,
@@ -8784,6 +8667,10 @@
           "supportsResponseSchema": false,
           "supportsTeeAttestation": true,
           "supportsE2EE": true,
+          "e2eeProtocols": [
+            "near-v4",
+            "v1"
+          ],
           "supportsVideoInput": false,
           "supportsVision": false,
           "supportsWebSearch": true,
@@ -8833,6 +8720,10 @@
           "supportsResponseSchema": false,
           "supportsTeeAttestation": true,
           "supportsE2EE": true,
+          "e2eeProtocols": [
+            "near-v4",
+            "v1"
+          ],
           "supportsVideoInput": false,
           "supportsVision": false,
           "supportsWebSearch": true,
@@ -8883,6 +8774,10 @@
           "supportsResponseSchema": false,
           "supportsTeeAttestation": true,
           "supportsE2EE": true,
+          "e2eeProtocols": [
+            "near-v4",
+            "v1"
+          ],
           "supportsVideoInput": false,
           "supportsVision": true,
           "supportsWebSearch": true,
@@ -8932,6 +8827,10 @@
           "supportsResponseSchema": false,
           "supportsTeeAttestation": true,
           "supportsE2EE": true,
+          "e2eeProtocols": [
+            "near-v4",
+            "v1"
+          ],
           "supportsVideoInput": false,
           "supportsVision": true,
           "supportsWebSearch": true,
