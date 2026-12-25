@@ -4136,6 +4136,62 @@
     },
     {
       "context_length": 1000000,
+      "created": 1798156800,
+      "id": "kimi-k3-2-flash",
+      "model_spec": {
+        "pricing": {
+          "input": {
+            "usd": 0.3,
+            "diem": 0.3
+          },
+          "cache_input": {
+            "usd": 0.006,
+            "diem": 0.006
+          },
+          "output": {
+            "usd": 1.2,
+            "diem": 1.2
+          }
+        },
+        "availableContextTokens": 1000000,
+        "maxCompletionTokens": 131072,
+        "capabilities": {
+          "optimizedForCode": true,
+          "quantization": "not-available",
+          "supportsAudioInput": false,
+          "supportsFunctionCalling": true,
+          "supportsLogProbs": false,
+          "supportsMultipleImages": true,
+          "maxImages": 10,
+          "supportsReasoning": true,
+          "supportsReasoningEffort": true,
+          "reasoningEffortOptions": [
+            "low",
+            "medium",
+            "high",
+            "max"
+          ],
+          "defaultReasoningEffort": "max",
+          "supportsResponseSchema": true,
+          "supportsTeeAttestation": false,
+          "supportsE2EE": false,
+          "supportsVideoInput": true,
+          "supportsVision": true,
+          "supportsWebSearch": true,
+          "supportsXSearch": false
+        },
+        "description": "Kimi K3.2 Flash is a fast multimodal reasoning model from Moonshot AI, with a 1M-token context window, image and video input, and always-on thinking. It is suited for coding, tool use, and agentic workflows.",
+        "name": "Kimi K3.2 Flash",
+        "offline": false,
+        "privacy": "anonymized",
+        "traits": []
+      },
+      "object": "model",
+      "owned_by": "venice.ai",
+      "type": "text"
+    },
+    {
+      "context_length": 1000000,
       "created": 1796774400,
       "id": "obliteratus-kimi-k3-1-pro",
       "model_spec": {
