@@ -2593,16 +2593,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.084,
-            "diem": 0.084
+            "usd": 0.168,
+            "diem": 0.168
           },
           "cache_input": {
-            "usd": 0.01,
-            "diem": 0.01
+            "usd": 0.02,
+            "diem": 0.02
           },
           "output": {
-            "usd": 0.24,
-            "diem": 0.24
+            "usd": 0.48,
+            "diem": 0.48
           }
         },
         "availableContextTokens": 1000000,
@@ -2649,16 +2649,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.042,
-            "diem": 0.042
+            "usd": 0.084,
+            "diem": 0.084
           },
           "cache_input": {
-            "usd": 0.005,
-            "diem": 0.005
+            "usd": 0.01,
+            "diem": 0.01
           },
           "output": {
-            "usd": 0.12,
-            "diem": 0.12
+            "usd": 0.24,
+            "diem": 0.24
           }
         },
         "availableContextTokens": 1000000,
