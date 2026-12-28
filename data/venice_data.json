@@ -770,16 +770,16 @@
       "model_spec": {
         "pricing": {
           "input": {
+            "usd": 0.07,
+            "diem": 0.07
+          },
+          "cache_input": {
             "usd": 0.035,
             "diem": 0.035
           },
-          "cache_input": {
-            "usd": 0.0175,
-            "diem": 0.0175
-          },
           "output": {
-            "usd": 0.2,
-            "diem": 0.2
+            "usd": 0.4,
+            "diem": 0.4
           }
         },
         "availableContextTokens": 200000,
@@ -937,12 +937,12 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.1,
-            "diem": 0.1
+            "usd": 0.2,
+            "diem": 0.2
           },
           "output": {
-            "usd": 0.45,
-            "diem": 0.45
+            "usd": 0.9,
+            "diem": 0.9
           }
         },
         "model_sets": [
@@ -989,12 +989,12 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.25,
-            "diem": 0.25
+            "usd": 0.5,
+            "diem": 0.5
           },
           "output": {
-            "usd": 1,
-            "diem": 1
+            "usd": 2,
+            "diem": 2
           }
         },
         "availableContextTokens": 128000,
@@ -1256,12 +1256,12 @@
         "betaModel": true,
         "pricing": {
           "input": {
-            "usd": 0.225,
-            "diem": 0.225
+            "usd": 0.45,
+            "diem": 0.45
           },
           "output": {
-            "usd": 1.6,
-            "diem": 1.6
+            "usd": 3.2,
+            "diem": 3.2
           }
         },
         "availableContextTokens": 262144,
@@ -1500,38 +1500,38 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.3125,
-            "diem": 0.3125
+            "usd": 0.625,
+            "diem": 0.625
           },
           "cache_input": {
-            "usd": 0.03125,
-            "diem": 0.03125
+            "usd": 0.0625,
+            "diem": 0.0625
           },
           "cache_write": {
-            "usd": 0.39,
-            "diem": 0.39
+            "usd": 0.78,
+            "diem": 0.78
           },
           "output": {
-            "usd": 1.875,
-            "diem": 1.875
+            "usd": 3.75,
+            "diem": 3.75
           },
           "extended": {
             "context_token_threshold": 256000,
             "input": {
-              "usd": 1.25,
-              "diem": 1.25
+              "usd": 2.5,
+              "diem": 2.5
             },
             "output": {
-              "usd": 3.75,
-              "diem": 3.75
+              "usd": 7.5,
+              "diem": 7.5
             },
             "cache_input": {
-              "usd": 0.03125,
-              "diem": 0.03125
+              "usd": 0.0625,
+              "diem": 0.0625
             },
             "cache_write": {
-              "usd": 0.39,
-              "diem": 0.39
+              "usd": 0.78,
+              "diem": 0.78
             }
           }
         },
@@ -4197,16 +4197,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 1,
-            "diem": 1
+            "usd": 2,
+            "diem": 2
           },
           "cache_input": {
-            "usd": 0.1,
-            "diem": 0.1
+            "usd": 0.2,
+            "diem": 0.2
           },
           "output": {
-            "usd": 5,
-            "diem": 5
+            "usd": 10,
+            "diem": 10
           }
         },
         "availableContextTokens": 1000000,
@@ -4668,68 +4668,6 @@
     {
       "context_length": 1000000,
       "created": 1776988800,
-      "id": "deepseek-v4-pro",
-      "model_spec": {
-        "pricing": {
-          "input": {
-            "usd": 1.65,
-            "diem": 1.65
-          },
-          "cache_input": {
-            "usd": 0.33,
-            "diem": 0.33
-          },
-          "output": {
-            "usd": 3.301,
-            "diem": 3.301
-          }
-        },
-        "availableContextTokens": 1000000,
-        "maxCompletionTokens": 262144,
-        "capabilities": {
-          "optimizedForCode": true,
-          "quantization": "not-available",
-          "supportsAudioInput": false,
-          "supportsFunctionCalling": true,
-          "supportsLogProbs": false,
-          "supportsMultipleImages": false,
-          "supportsReasoning": true,
-          "supportsReasoningEffort": true,
-          "reasoningEffortOptions": [
-            "none",
-            "low",
-            "medium",
-            "high"
-          ],
-          "defaultReasoningEffort": "low",
-          "supportsResponseSchema": true,
-          "supportsTeeAttestation": false,
-          "supportsE2EE": false,
-          "supportsVideoInput": false,
-          "supportsVision": false,
-          "supportsWebSearch": true,
-          "supportsXSearch": false
-        },
-        "deprecation": {
-          "autoRemap": true,
-          "date": "2026-12-28T00:00:00.000Z",
-          "removesAt": "2026-12-28T00:00:00.000Z",
-          "replacementModelId": "deepseek-v4-pro-0813"
-        },
-        "description": "DeepSeek V4 Pro is a 1.6T-parameter Mixture-of-Experts model with 49B active parameters and a 1M-token context window. Built for advanced reasoning, coding, and long-horizon agentic workflows with a hybrid attention system for efficient long-context processing.",
-        "name": "DeepSeek V4 Pro",
-        "modelSource": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
-        "offline": false,
-        "privacy": "private",
-        "traits": []
-      },
-      "object": "model",
-      "owned_by": "venice.ai",
-      "type": "text"
-    },
-    {
-      "context_length": 1000000,
-      "created": 1776988800,
       "id": "deepseek-v4-flash",
       "model_spec": {
         "pricing": {
@@ -4966,16 +4904,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.165,
-            "diem": 0.165
+            "usd": 0.33,
+            "diem": 0.33
           },
           "cache_input": {
-            "usd": 0.004125,
-            "diem": 0.004125
+            "usd": 0.00825,
+            "diem": 0.00825
           },
           "output": {
-            "usd": 0.66,
-            "diem": 0.66
+            "usd": 1.32,
+            "diem": 1.32
           }
         },
         "availableContextTokens": 1000000,
@@ -5024,16 +4962,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.165,
-            "diem": 0.165
+            "usd": 0.33,
+            "diem": 0.33
           },
           "cache_input": {
-            "usd": 0.004125,
-            "diem": 0.004125
+            "usd": 0.00825,
+            "diem": 0.00825
           },
           "output": {
-            "usd": 0.66,
-            "diem": 0.66
+            "usd": 1.32,
+            "diem": 1.32
           }
         },
         "availableContextTokens": 1000000,
@@ -5086,16 +5024,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.075,
-            "diem": 0.075
+            "usd": 0.15,
+            "diem": 0.15
           },
           "cache_input": {
-            "usd": 0.00375,
-            "diem": 0.00375
+            "usd": 0.0075,
+            "diem": 0.0075
           },
           "output": {
-            "usd": 0.3,
-            "diem": 0.3
+            "usd": 0.6,
+            "diem": 0.6
           }
         },
         "availableContextTokens": 1000000,
@@ -5144,16 +5082,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.0825,
-            "diem": 0.0825
+            "usd": 0.165,
+            "diem": 0.165
           },
           "cache_input": {
-            "usd": 0.0165,
-            "diem": 0.0165
+            "usd": 0.033,
+            "diem": 0.033
           },
           "output": {
-            "usd": 0.275,
-            "diem": 0.275
+            "usd": 0.55,
+            "diem": 0.55
           }
         },
         "availableContextTokens": 1048576,
@@ -5479,16 +5417,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 1.875,
-            "diem": 1.875
-          },
-          "cache_input": {
-            "usd": 0.46875,
-            "diem": 0.46875
-          },
-          "output": {
             "usd": 3.75,
             "diem": 3.75
+          },
+          "cache_input": {
+            "usd": 0.9375,
+            "diem": 0.9375
+          },
+          "output": {
+            "usd": 7.5,
+            "diem": 7.5
           }
         },
         "availableContextTokens": 128000,
@@ -5529,16 +5467,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.4375,
-            "diem": 0.4375
-          },
-          "cache_input": {
-            "usd": 0.1125,
-            "diem": 0.1125
-          },
-          "output": {
             "usd": 0.875,
             "diem": 0.875
+          },
+          "cache_input": {
+            "usd": 0.225,
+            "diem": 0.225
+          },
+          "output": {
+            "usd": 1.75,
+            "diem": 1.75
           }
         },
         "availableContextTokens": 128000,
@@ -5579,16 +5517,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 1.875,
-            "diem": 1.875
-          },
-          "cache_input": {
-            "usd": 0.46875,
-            "diem": 0.46875
-          },
-          "output": {
             "usd": 3.75,
             "diem": 3.75
+          },
+          "cache_input": {
+            "usd": 0.9375,
+            "diem": 0.9375
+          },
+          "output": {
+            "usd": 7.5,
+            "diem": 7.5
           }
         },
         "availableContextTokens": 262144,
@@ -5629,16 +5567,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.4375,
-            "diem": 0.4375
-          },
-          "cache_input": {
-            "usd": 0.1125,
-            "diem": 0.1125
-          },
-          "output": {
             "usd": 0.875,
             "diem": 0.875
+          },
+          "cache_input": {
+            "usd": 0.225,
+            "diem": 0.225
+          },
+          "output": {
+            "usd": 1.75,
+            "diem": 1.75
           }
         },
         "availableContextTokens": 262144,
@@ -5679,16 +5617,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 1.5,
-            "diem": 1.5
+            "usd": 3,
+            "diem": 3
           },
           "cache_input": {
-            "usd": 0.15,
-            "diem": 0.15
+            "usd": 0.3,
+            "diem": 0.3
           },
           "output": {
-            "usd": 2.5,
-            "diem": 2.5
+            "usd": 5,
+            "diem": 5
           }
         },
         "availableContextTokens": 1000000,
@@ -5729,16 +5667,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.625,
-            "diem": 0.625
-          },
-          "cache_input": {
-            "usd": 0.0625,
-            "diem": 0.0625
-          },
-          "output": {
             "usd": 1.25,
             "diem": 1.25
+          },
+          "cache_input": {
+            "usd": 0.125,
+            "diem": 0.125
+          },
+          "output": {
+            "usd": 2.5,
+            "diem": 2.5
           }
         },
         "availableContextTokens": 1000000,
@@ -5780,16 +5718,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.625,
-            "diem": 0.625
-          },
-          "cache_input": {
-            "usd": 0.0625,
-            "diem": 0.0625
-          },
-          "output": {
             "usd": 1.25,
             "diem": 1.25
+          },
+          "cache_input": {
+            "usd": 0.125,
+            "diem": 0.125
+          },
+          "output": {
+            "usd": 2.5,
+            "diem": 2.5
           }
         },
         "availableContextTokens": 1000000,
@@ -5831,16 +5769,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 1.875,
-            "diem": 1.875
+            "usd": 3.75,
+            "diem": 3.75
           },
           "cache_input": {
-            "usd": 0.1875,
-            "diem": 0.1875
+            "usd": 0.375,
+            "diem": 0.375
           },
           "output": {
-            "usd": 6.25,
-            "diem": 6.25
+            "usd": 12.5,
+            "diem": 12.5
           }
         },
         "availableContextTokens": 1000000,
@@ -8489,12 +8427,12 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.095,
-            "diem": 0.095
+            "usd": 0.19,
+            "diem": 0.19
           },
           "output": {
-            "usd": 0.44,
-            "diem": 0.44
+            "usd": 0.88,
+            "diem": 0.88
           }
         },
         "availableContextTokens": 64000,
@@ -8857,16 +8795,16 @@
       "model_spec": {
         "pricing": {
           "input": {
-            "usd": 0.1875,
-            "diem": 0.1875
+            "usd": 0.375,
+            "diem": 0.375
           },
           "cache_input": {
-            "usd": 0.00375,
-            "diem": 0.00375
+            "usd": 0.0075,
+            "diem": 0.0075
           },
           "output": {
-            "usd": 0.75,
-            "diem": 0.75
+            "usd": 1.5,
+            "diem": 1.5
           }
         },
         "availableContextTokens": 1000000,
