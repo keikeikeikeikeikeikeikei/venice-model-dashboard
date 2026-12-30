@@ -812,7 +812,7 @@
     <div class="container">
         <header>
             <h1>Venice Model Pricing</h1>
-            <div class="meta">Generated from Live API Data (2026-12-29 09:28)</div>
+            <div class="meta">Generated from Live API Data (2026-12-30 09:08)</div>
         </header>
 
         <div class="controls">
@@ -1520,7 +1520,7 @@
           "supportsResponseSchema": true,
           "supportsTeeAttestation": false,
           "supportsE2EE": false,
-          "supportsVideoInput": false,
+          "supportsVideoInput": true,
           "supportsVision": true,
           "supportsWebSearch": true,
           "supportsXSearch": false
@@ -1530,7 +1530,9 @@
         "modelSource": "https://docs.z.ai/guides/llm/glm-5.4",
         "offline": false,
         "privacy": "private",
-        "traits": []
+        "traits": [
+          "default_code"
+        ]
       },
       "object": "model",
       "owned_by": "venice.ai",
@@ -1693,7 +1695,7 @@
           "supportsWebSearch": true,
           "supportsXSearch": false
         },
-        "description": "GLM-4.7-Flash-Heretic is an uncensored experimental variant of GLM-4.7-Flash, optimized for creative freedom and unfiltered dialogue with fast inference speed.",
+        "description": "GLM-4.7-Flash-Heretic is an unrestricted experimental variant of GLM-4.7-Flash, optimized for creative freedom and unfiltered dialogue with fast inference speed.",
         "name": "GLM 4.7 Flash Heretic",
         "modelSource": "https://huggingface.co/Olafangensan/GLM-4.7-Flash-heretic",
         "offline": false,
@@ -1853,8 +1855,8 @@
           "supportsWebSearch": true,
           "supportsXSearch": false
         },
-        "description": "Venice Uncensored 1.2 is designed for maximum creative freedom and authentic interaction. Built for open-ended exploration, roleplay, and unfiltered dialogue with improved capabilities over 1.1.",
-        "name": "Venice Uncensored 1.2",
+        "description": "Venice Unrestricted 1.2 is designed for maximum creative freedom and authentic interaction. Built for open-ended exploration, roleplay, and unfiltered dialogue with improved capabilities over 1.1.",
+        "name": "Venice Unrestricted 1.2",
         "modelSource": "https://huggingface.co/cognitivecomputations/Dolphin-Mistral-24B-Venice-Edition",
         "offline": false,
         "privacy": "private",
@@ -1903,7 +1905,7 @@
           "supportsXSearch": false
         },
         "description": "Optimized for creative roleplay scenarios with maximum freedom. Designed for immersive storytelling, character interactions, and open-ended creative writing.",
-        "name": "Venice Role Play Uncensored",
+        "name": "Venice Role Play Unrestricted",
         "modelSource": "https://huggingface.co/dphnAI/24B-3.2-RP-K2-final",
         "offline": false,
         "privacy": "private",
@@ -2021,7 +2023,9 @@
         "modelSource": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
         "offline": false,
         "privacy": "private",
-        "traits": []
+        "traits": [
+          "default_vision"
+        ]
       },
       "object": "model",
       "owned_by": "venice.ai",
@@ -2181,9 +2185,7 @@
         "modelSource": "https://huggingface.co/Qwen/Qwen3.8-27B-FP8",
         "offline": false,
         "privacy": "private",
-        "traits": [
-          "default_vision"
-        ],
+        "traits": [],
         "uncensored": true
       },
       "object": "model",
@@ -2448,8 +2450,8 @@
             "default": 0.8
           }
         },
-        "description": "Qwen 3.6 Plus Uncensored is an uncensored variant of Alibaba's Qwen 3.6 Plus, a reasoning model with exceptional performance across coding, reasoning, and general knowledge tasks. Features mixed reasoning, function calling, and multimodal input support.",
-        "name": "Qwen 3.6 Plus Uncensored",
+        "description": "Qwen 3.6 Plus Unrestricted is an unrestricted variant of Alibaba's Qwen 3.6 Plus, a reasoning model with exceptional performance across coding, reasoning, and general knowledge tasks. Features mixed reasoning, function calling, and multimodal input support.",
+        "name": "Qwen 3.6 Plus Unrestricted",
         "modelSource": "https://www.alibabacloud.com/blog/qwen3-6-plus-towards-real-world-agents_603005",
         "offline": false,
         "privacy": "anonymized",
@@ -5135,7 +5137,7 @@
             "default": 1.02
           }
         },
-        "description": "Obliteratus Kimi K3.1 Pro is an uncensored variant of Kimi K3.1 Pro, Moonshot AI's flagship multimodal reasoning model and the post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, agentic workflows, financial research, and 3D modeling through CAD code, with no content-filtering guardrails.",
+        "description": "Obliteratus Kimi K3.1 Pro is an unrestricted variant of Kimi K3.1 Pro, Moonshot AI's flagship multimodal reasoning model and the post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, agentic workflows, financial research, and 3D modeling through CAD code, with no content-filtering guardrails.",
         "name": "Obliteratus Kimi K3.1 Pro",
         "modelSource": "https://huggingface.co/OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED",
         "offline": false,
@@ -5198,7 +5200,9 @@
         "modelSource": "https://www.kimi.ai/blog/kimi-k3-1-pro",
         "offline": false,
         "privacy": "private",
-        "traits": []
+        "traits": [
+          "default_reasoning"
+        ]
       },
       "object": "model",
       "owned_by": "venice.ai",
@@ -5312,9 +5316,7 @@
         "modelSource": "https://huggingface.co/moonshotai/Kimi-K3",
         "offline": false,
         "privacy": "private",
-        "traits": [
-          "default_reasoning"
-        ]
+        "traits": []
       },
       "object": "model",
       "owned_by": "venice.ai",
@@ -5765,8 +5767,8 @@
           "supportsWebSearch": true,
           "supportsXSearch": false
         },
-        "description": "DeepSeek V4.1 Flash Uncensored is an abliterated, uncensored variant of DeepSeek V4.1 Flash, a multimodal Mixture-of-Experts model with 552B backbone parameters (8B active on input, 16B on output) and a 1M-token context window. It natively processes images and text, with strong reasoning, coding, and agentic performance and no content-filtering guardrails.",
-        "name": "DeepSeek V4.1 Flash Uncensored",
+        "description": "DeepSeek V4.1 Flash Unrestricted is an abliterated, unrestricted variant of DeepSeek V4.1 Flash, a multimodal Mixture-of-Experts model with 552B backbone parameters (8B active on input, 16B on output) and a 1M-token context window. It natively processes images and text, with strong reasoning, coding, and agentic performance and no content-filtering guardrails.",
+        "name": "DeepSeek V4.1 Flash Unrestricted",
         "modelSource": "https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-UNCENSORED-FP8",
         "offline": false,
         "privacy": "private",
@@ -5823,16 +5825,12 @@
           "supportsWebSearch": true,
           "supportsXSearch": false
         },
-        "description": "DeepSeek V4.1 Flash 1017 Uncensored is an abliterated, uncensored variant of DeepSeek V4.1 Flash 1017, a multimodal Mixture-of-Experts model with 552B backbone parameters (8B active on input, 16B on output) and a 1M-token context window. It natively processes images and text, with strong reasoning, coding, and agentic performance and no content-filtering guardrails.",
-        "name": "DeepSeek V4.1 Flash 1017 Uncensored",
+        "description": "DeepSeek V4.1 Flash 1017 Unrestricted is an abliterated, unrestricted variant of DeepSeek V4.1 Flash 1017, a multimodal Mixture-of-Experts model with 552B backbone parameters (8B active on input, 16B on output) and a 1M-token context window. It natively processes images and text, with strong reasoning, coding, and agentic performance and no content-filtering guardrails.",
+        "name": "DeepSeek V4.1 Flash 1017 Unrestricted",
         "modelSource": "https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8",
         "offline": false,
         "privacy": "private",
-        "traits": [
-          "app_default",
-          "default",
-          "function_calling_default"
-        ],
+        "traits": [],
         "uncensored": true
       },
       "object": "model",
@@ -5890,7 +5888,11 @@
         "modelSource": "https://huggingface.co/OBLITERATUS/DeepSeek-V4.1-Flash-1214-OBLITERATED",
         "offline": false,
         "privacy": "private",
-        "traits": [],
+        "traits": [
+          "app_default",
+          "default",
+          "function_calling_default"
+        ],
         "uncensored": true
       },
       "object": "model",
@@ -5942,8 +5944,8 @@
           "supportsWebSearch": true,
           "supportsXSearch": false
         },
-        "description": "GLM 5.3 Flash Uncensored is an abliterated, uncensored variant of GLM-5.3 Flash, a reasoning model designed for coding, sustained agentic work, and production workloads, with a 1M-token context window. It natively processes images and text, with strong reasoning, coding, and agentic performance and no content-filtering guardrails.",
-        "name": "GLM 5.3 Flash Uncensored",
+        "description": "GLM 5.3 Flash Unrestricted is an abliterated, unrestricted variant of GLM-5.3 Flash, a reasoning model designed for coding, sustained agentic work, and production workloads, with a 1M-token context window. It natively processes images and text, with strong reasoning, coding, and agentic performance and no content-filtering guardrails.",
+        "name": "GLM 5.3 Flash Unrestricted",
         "modelSource": "https://huggingface.co/dealignai/GLM-5.3-Flash-UNCENSORED-FP8",
         "offline": false,
         "privacy": "private",
@@ -6168,9 +6170,7 @@
         "modelSource": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813",
         "offline": false,
         "privacy": "private",
-        "traits": [
-          "default_code"
-        ]
+        "traits": []
       },
       "object": "model",
       "owned_by": "venice.ai",
@@ -9279,8 +9279,8 @@
           "supportsWebSearch": true,
           "supportsXSearch": false
         },
-        "description": "Gemma 4 26B A4B Uncensored running in a Trusted Execution Environment (TEE). An uncensored variant of Google's Gemma 4 MoE model with 25.2B total / 3.8B active parameters, with hardware attestation evidence available for independent verification.",
-        "name": "Gemma 4 26B A4B Uncensored",
+        "description": "Gemma 4 26B A4B Unrestricted running in a Trusted Execution Environment (TEE). An unrestricted variant of Google's Gemma 4 MoE model with 25.2B total / 3.8B active parameters, with hardware attestation evidence available for independent verification.",
+        "name": "Gemma 4 26B A4B Unrestricted",
         "modelSource": "https://huggingface.co/coder3101/gemma-4-26B-A4B-it-heretic",
         "offline": false,
         "privacy": "private",
@@ -12896,9 +12896,7 @@
         "modelSource": "https://huggingface.co/Qwen/Qwen-Image",
         "offline": false,
         "privacy": "anonymized",
-        "traits": [
-          "highest_quality"
-        ]
+        "traits": []
       },
       "object": "model",
       "owned_by": "venice.ai",
@@ -13174,7 +13172,9 @@
         "modelSource": "https://www.alibabacloud.com/help/en/model-studio/models",
         "offline": false,
         "privacy": "anonymized",
-        "traits": [],
+        "traits": [
+          "highest_quality"
+        ],
         "uncensored": true
       },
       "object": "model",
@@ -27261,8 +27261,8 @@
           "singleImageAspectRatio": true
         },
         "supportsOptimizePromptThinking": false,
-        "description": "Qwen Edit Uncensored is an unrestricted image editor based on Alibaba's Qwen image editing model, with improved quality and precision. It changes a source image from a natural-language instruction, without masks.",
-        "name": "Qwen Edit Uncensored",
+        "description": "Qwen Edit Unrestricted is an unrestricted image editor based on Alibaba's Qwen image editing model, with improved quality and precision. It changes a source image from a natural-language instruction, without masks.",
+        "name": "Qwen Edit Unrestricted",
         "offline": false,
         "privacy": "private",
         "traits": [],
